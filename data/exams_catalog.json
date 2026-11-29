@@ -1,0 +1,191 @@
+[
+  {
+    "shortId": "rdlz5",
+    "examId": "exam_mwgkpeio1rsn",
+    "grade": "12",
+    "assignedClasses": [
+      "12B1TVK",
+      "12B2TVK"
+    ],
+    "assignedStudentCodes": [
+      "SON01",
+      "T1",
+      "T2"
+    ],
+    "openAt": "",
+    "closeAt": "",
+    "title": "TOAN12.CHUONG2.BAI1. Vecto trong không gian",
+    "studentLink": "/s/rdlz5",
+    "directUrl": "/s/rdlz5",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-14T15:41:21.216Z",
+    "updatedAt": "2026-11-15T01:17:00.112Z",
+    "passcode": "",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rdlz5.json"
+  },
+  {
+    "shortId": "czp4t",
+    "examId": "exam_mwqh5v3vbsfr",
+    "grade": "10",
+    "assignedClasses": [
+      "10B2TVK",
+      "10B3TVK"
+    ],
+    "assignedStudentCodes": [
+      "DIEP",
+      "PHONG",
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN10.CHUONG4.BAI1. Khái niệm Vecto",
+    "studentLink": "https://toanthaythuc.vercel.app/s/czp4t",
+    "directUrl": "/s/czp4t",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/czp4t.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-21T14:01:45.000Z",
+    "updatedAt": "2026-11-21T14:01:45.000Z"
+  },
+  {
+    "shortId": "1o540",
+    "examId": "exam_mwqi3gogalkk",
+    "grade": "11",
+    "assignedClasses": [
+      "TEST"
+    ],
+    "assignedStudentCodes": [
+      "UYEN",
+      "BNGAN",
+      "T1"
+    ],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN11.CHUONG4.BAI1. Đại cương về đường thẳng và mặt phẳng",
+    "studentLink": "https://toanthaythuc.vercel.app/s/1o540",
+    "directUrl": "/s/1o540",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1o540.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-21T14:27:15.000Z",
+    "updatedAt": "2026-11-21T14:27:15.000Z"
+  },
+  {
+    "shortId": "yim3p",
+    "examId": "yim3p",
+    "grade": "12",
+    "assignedClasses": [
+      "12B1TVK",
+      "12B2TVK"
+    ],
+    "assignedStudentCodes": [
+      "T2",
+      "SON01"
+    ],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN12.CHUONG2.BAI2. Hệ tọa độ trong không gian",
+    "studentLink": "https://toanthaythuc.vercel.app/s/yim3p",
+    "directUrl": "/s/yim3p",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/yim3p.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-25T00:53:07.000Z",
+    "updatedAt": "2026-11-25T01:49:12.000Z"
+  },
+  {
+    "shortId": "17chq",
+    "examId": "exam_mwvgv6anv7sk",
+    "grade": "12",
+    "assignedClasses": [],
+    "assignedStudentCodes": [],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN12.CHUONG2.BAI2. Hệ tọa độ không gian",
+    "studentLink": "https://toanthaythuc.vercel.app/s/17chq",
+    "directUrl": "/s/17chq",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/17chq.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-25T01:51:25.000Z",
+    "updatedAt": "2026-11-25T02:05:41.999Z"
+  },
+  {
+    "shortId": "schrg",
+    "examId": "schrg",
+    "grade": "10",
+    "assignedClasses": [
+      "10B3TVK",
+      "10B2TVK"
+    ],
+    "assignedStudentCodes": [
+      "DIEP",
+      "PHONG",
+      "T1",
+      "T2"
+    ],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN10.CHUONG4.BAI2. Tổng hiệu của 2 vecto",
+    "studentLink": "https://toanthaythuc.vercel.app/s/schrg",
+    "directUrl": "/s/schrg",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/schrg.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-26T03:20:35.000Z",
+    "updatedAt": "2026-11-26T03:20:35.000Z"
+  },
+  {
+    "shortId": "rneri",
+    "examId": "rneri",
+    "grade": "11",
+    "assignedClasses": [],
+    "assignedStudentCodes": [],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN11.CHUONG5.BAI1. Giới hạn của dãy số.",
+    "studentLink": "https://toanthaythuc.vercel.app/s/rneri",
+    "directUrl": "/s/rneri",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rneri.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-26T09:50:14.000Z",
+    "updatedAt": "2026-11-26T09:50:14.000Z"
+  },
+  {
+    "shortId": "1epw0",
+    "examId": "1epw0",
+    "grade": "10",
+    "assignedClasses": [],
+    "assignedStudentCodes": [],
+    "openAt": "",
+    "closeAt": "",
+    "passcode": "",
+    "title": "TOAN10.CHUONG4.BAI3. Tích vecto với một số",
+    "studentLink": "https://toanthaythuc.vercel.app/s/1epw0",
+    "directUrl": "/s/1epw0",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1epw0.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "isPublished": true,
+    "createdAt": "2026-11-29T12:40:26.000Z",
+    "updatedAt": "2026-11-29T12:40:26.000Z"
+  }
+]
