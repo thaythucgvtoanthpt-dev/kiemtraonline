@@ -1,0 +1,1352 @@
+[
+  {
+    "studentCode": "10B2TVK01",
+    "fullName": "Nguyễn Thị Mai Anh",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK02",
+    "fullName": "Đặng Đoàn Ngọc Bảo",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK03",
+    "fullName": "Trần Bảo Bảo",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK04",
+    "fullName": "Nguyễn Phan Khánh Băng",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK05",
+    "fullName": "Võ Lê Khánh Băng",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK06",
+    "fullName": "Nguyễn Thanh Minh Châu",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK07",
+    "fullName": "Nguyễn Thanh Ngọc Châu",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK08",
+    "fullName": "Nguyễn Thị Thùy Dương",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK09",
+    "fullName": "Nguyễn Thị Diễm Hà",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK10",
+    "fullName": "Hồ Nguyễn Bảo Hân",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK11",
+    "fullName": "Hồ Thị Thu Hiền",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK12",
+    "fullName": "Nguyễn Ngọc Gia Khang",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK13",
+    "fullName": "Lê Thị Mỹ Linh",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK14",
+    "fullName": "Hồ Thị Khánh Ly",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK15",
+    "fullName": "Đoàn Lê Trà My",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK16",
+    "fullName": "Lê Trần Minh Ngọc",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK17",
+    "fullName": "Bùi Thị Phương Nhi",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK18",
+    "fullName": "Lê Băng Nhi",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK19",
+    "fullName": "Trần Thị Khánh Nhi",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK20",
+    "fullName": "Nguyễn Văn Sáng",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK21",
+    "fullName": "Nguyễn Võ Minh Tâm",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK22",
+    "fullName": "Nguyễn Thị Thu Thanh",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK23",
+    "fullName": "Đoàn Văn Trường Thành",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK24",
+    "fullName": "Đoàn Dạ Thảo",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK25",
+    "fullName": "Nguyễn Bá Thắng",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK26",
+    "fullName": "Lê Nguyễn Minh Thiện",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK27",
+    "fullName": "Nguyễn Thị Minh Thy",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK28",
+    "fullName": "Nguyễn Thị Phương Thy",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK29",
+    "fullName": "Nguyễn Thị Như Trang",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK30",
+    "fullName": "Trần Lê Thùy Trinh",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK31",
+    "fullName": "Lê Hà Vy",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK32",
+    "fullName": "Hoàng Ngọc Hải Yến",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK33",
+    "fullName": "Phạm Ngọc Đức",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B2TVK34",
+    "fullName": "Nguyễn Viết Khôi Nguyên",
+    "className": "10B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK01",
+    "fullName": "Hoàng Thiên An",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK02",
+    "fullName": "Nguyễn Văn Ben",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK03",
+    "fullName": "Võ Thành Công",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK04",
+    "fullName": "Trần Nguyễn Nhật Đăng",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK05",
+    "fullName": "Nguyễn Đăng Thị Ngọc Giàu",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK06",
+    "fullName": "Nguyễn Như Hải",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK07",
+    "fullName": "Nguyễn Hữu Trung Hiếu",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK08",
+    "fullName": "Trần Nguyễn Gia Hưng",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK09",
+    "fullName": "Nguyễn Thị Diễm Hương",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK10",
+    "fullName": "Lê Văn Khang",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK11",
+    "fullName": "Nguyễn Hoành Kiệt",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK12",
+    "fullName": "Nguyễn Hữu Anh Kiệt",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK13",
+    "fullName": "Lê Thị Hồng Lam",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK14",
+    "fullName": "Trần Văn Mạnh",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK15",
+    "fullName": "Nguyễn Bá Hoàng Nam",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK16",
+    "fullName": "Trương Thị Kim Ngân",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK17",
+    "fullName": "Nguyễn Hoàng Bảo Ngọc",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK18",
+    "fullName": "Nguyễn Lê Bảo Ngọc",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK19",
+    "fullName": "Nguyễn Thị Khánh Ngọc",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK20",
+    "fullName": "Nguyễn Văn Nhật",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK21",
+    "fullName": "Nguyễn Ngọc Uyên Nhi",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK22",
+    "fullName": "Võ Văn Phố",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK23",
+    "fullName": "Nguyễn Ngọc Phúc",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK24",
+    "fullName": "Hoàng Nguyễn Ngọc Quốc",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK25",
+    "fullName": "Võ Văn Sao",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK26",
+    "fullName": "Trần Hạo Thiên",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK27",
+    "fullName": "Lê Kỳ Chí Thiện",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK28",
+    "fullName": "Hoàng Thị Minh Thư",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK29",
+    "fullName": "Trần Ngọc Bảo Trâm",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK30",
+    "fullName": "Nguyễn Thị Trân",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK31",
+    "fullName": "Nguyễn Văn Tân Việt",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "10B3TVK32",
+    "fullName": "Phạm Bá Quang Vũ",
+    "className": "10B3TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK01",
+    "fullName": "Lê Phan Nguyên An",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK02",
+    "fullName": "Nguyễn Thị Hoài Anh",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK03",
+    "fullName": "Nguyễn Đức Đạt",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK04",
+    "fullName": "Nguyễn Văn Đạt",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK05",
+    "fullName": "Dương Minh Đăng",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK06",
+    "fullName": "Võ Thị Bảo Hân",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK07",
+    "fullName": "Nguyễn Đức Hiếu",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK08",
+    "fullName": "Phan Trọng Nguyên Hiếu",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK09",
+    "fullName": "Nguyễn Bá Huỳnh",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK10",
+    "fullName": "Nguyễn Văn Khánh",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK11",
+    "fullName": "Lê Hoàng Nhật Linh",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK12",
+    "fullName": "Ngô Văn Phi Long",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK13",
+    "fullName": "Lê Thị Kiều My",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK14",
+    "fullName": "Lê Thị Trà My",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK15",
+    "fullName": "Nguyễn Như Thị Hoài My",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK16",
+    "fullName": "Nguyễn Thị Ni Na",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK17",
+    "fullName": "Trần Lê Nguyệt Nga",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK18",
+    "fullName": "Nguyễn Thị Ngân",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK19",
+    "fullName": "Nguyễn Khoa Bảo Ngọc",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK20",
+    "fullName": "Nguyễn Lê Khánh Ngọc",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK21",
+    "fullName": "Phan Trí Nhân",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK22",
+    "fullName": "Nguyễn Anh Nhật",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK23",
+    "fullName": "Nguyễn Thị Ái Nhi",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK24",
+    "fullName": "Trương Thị Phương Nhi",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK25",
+    "fullName": "Nguyễn Thiên Anh Quân",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK26",
+    "fullName": "Lê Thị Thu Thảo",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK27",
+    "fullName": "Nguyễn Thanh Thảo",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK28",
+    "fullName": "Nguyễn Đức Thuận",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK29",
+    "fullName": "Cao Thị Thùy",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK30",
+    "fullName": "Nguyễn Thị Minh Thư",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK31",
+    "fullName": "Phan Văn Tiến",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK32",
+    "fullName": "Nguyễn Trường Tịnh",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK33",
+    "fullName": "Hồ Văn Anh Trí",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK34",
+    "fullName": "Lê Hoàng Anh Tuấn",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK35",
+    "fullName": "Nguyễn Ngô Thanh Vân",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B1TVK36",
+    "fullName": "Nguyễn Như Thị Bảo Vy",
+    "className": "12B1TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK01",
+    "fullName": "Lê Văn An",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK02",
+    "fullName": "Bùi Lê Tú Anh",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK03",
+    "fullName": "Trần Thị Hoài Anh",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK04",
+    "fullName": "Nguyễn Trương Ngọc Ánh",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK05",
+    "fullName": "Trần Thị Hoài Cúc",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK06",
+    "fullName": "Trương Văn Thành Đạt",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK07",
+    "fullName": "Nguyễn Đoàn Việt Đức",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK08",
+    "fullName": "Nguyễn Thị Thu Hà",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK09",
+    "fullName": "Lê Thị Diệu Hiền",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK10",
+    "fullName": "Lê Tấn Hoàng Hiếu",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK11",
+    "fullName": "Hoàng Phước Huy Hiệu",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK12",
+    "fullName": "Lê Quang Hoài",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK13",
+    "fullName": "Lê Tấn Nhật Huy",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK14",
+    "fullName": "Nguyễn Ngọc Nhật Huy",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK15",
+    "fullName": "Lê Phước Tuấn Kiệt",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK16",
+    "fullName": "Trương Thị Cẩm Linh",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK17",
+    "fullName": "Lê Độ Thành Long",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK18",
+    "fullName": "Trương Thái Thảo My",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK19",
+    "fullName": "Võ Thị Diệu My",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK20",
+    "fullName": "Nguyễn Thị Bảo Ngọc",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK21",
+    "fullName": "Nguyễn Thị Bảo Ngọc",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK22",
+    "fullName": "Hồ Tâm Như",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK23",
+    "fullName": "Phan Lê Kiều Oanh",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK24",
+    "fullName": "Lê Nguyễn Nhật Phong",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK25",
+    "fullName": "Nguyễn Thái Quyền",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK26",
+    "fullName": "Nguyễn Văn Duy Sỹ",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK27",
+    "fullName": "Lê Văn Tài",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK28",
+    "fullName": "Lê Văn Đức Thịnh",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK29",
+    "fullName": "Trần Thị Ngọc Thùy",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK30",
+    "fullName": "Nguyễn Trần Kim Thy",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK31",
+    "fullName": "Dương Bá Tuấn",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK32",
+    "fullName": "Trương Lê Anh Tuấn",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK33",
+    "fullName": "Lê Thị Như Ý",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "12B2TVK34",
+    "fullName": "Nguyễn Khoa Ngọc Zin",
+    "className": "12B2TVK",
+    "schoolName": "THPT Trần Văn Kỷ",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "SON01",
+    "fullName": "Chí Sơn",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "T1",
+    "fullName": "Test01",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "T2",
+    "fullName": "Test02",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "T3",
+    "fullName": "Test03",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "T4",
+    "fullName": "Test04",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "T5",
+    "fullName": "Test05",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "PHONG",
+    "fullName": "Thanh Phong",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "DIEP",
+    "fullName": "Ngọc Diệp",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "HUNG",
+    "fullName": "Gia Hưng",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "HUY",
+    "fullName": "Gia Huy",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "BNGAN",
+    "fullName": "Bảo Ngân",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "UYEN",
+    "fullName": "Thu Uyên",
+    "className": "TOÁN THẦY THÚC",
+    "schoolName": "Toán thầy Thúc",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "TE1",
+    "fullName": "Kiểm tra",
+    "className": "TEST",
+    "schoolName": "THPT",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  },
+  {
+    "studentCode": "TE2",
+    "fullName": "Kiểm tra",
+    "className": "TEST",
+    "schoolName": "THPT",
+    "password": "123456",
+    "createdAt": "2026-11-29T22:07:54.278Z",
+    "updatedAt": "2026-11-29T22:07:54.278Z"
+  }
+]
