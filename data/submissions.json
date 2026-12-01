@@ -3425,7 +3425,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK14_1795594246000",
@@ -3451,7 +3452,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:3/6"
+    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:3/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK17_1795598723000",
@@ -3477,7 +3479,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:10/12 | PII:4/4 | PIII:3/6"
+    "detailsSummary": "PI:10/12 | PII:4/4 | PIII:3/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK17_1795607654000",
@@ -3503,7 +3506,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:2/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:2/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK17_1795608616000",
@@ -3529,7 +3533,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:3/6"
+    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:3/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK11_1795610219000",
@@ -3555,7 +3560,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:11/12 | PII:4/4 | PIII:2/6"
+    "detailsSummary": "PI:11/12 | PII:4/4 | PIII:2/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_schrg_T1_1795614546000",
@@ -3581,7 +3587,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:3/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:3/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK24_1795614566000",
@@ -3607,7 +3614,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:4/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:4/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK23_1795615322000",
@@ -3633,7 +3641,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK24_1795616151000",
@@ -3659,7 +3668,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:4/6"
+    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:4/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK23_1795616192000",
@@ -3685,7 +3695,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:3/6"
+    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:3/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK15_1795671752000",
@@ -3711,7 +3722,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:4/6"
+    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:4/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK23_1795673048000",
@@ -3737,7 +3749,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:10/12 | PII:4/4 | PIII:3/6"
+    "detailsSummary": "PI:10/12 | PII:4/4 | PIII:3/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK29_1795673343000",
@@ -3763,7 +3776,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK29_1795674330000",
@@ -3789,7 +3803,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:9/12 | PII:4/4 | PIII:5/6"
+    "detailsSummary": "PI:9/12 | PII:4/4 | PIII:5/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK18_1795702910000",
@@ -3815,7 +3830,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:11/12 | PII:4/4 | PIII:4/6"
+    "detailsSummary": "PI:11/12 | PII:4/4 | PIII:4/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B2TVK21_1795703405000",
@@ -3841,7 +3857,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:2/6"
+    "detailsSummary": "PI:12/12 | PII:4/4 | PIII:2/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_SON01_1795704022000",
@@ -3867,7 +3884,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6"
+    "detailsSummary": "PI:0/12 | PII:0/4 | PIII:0/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_SON01_1795705945000",
@@ -3893,7 +3911,8 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:11/12 | PII:4/4 | PIII:5/6"
+    "detailsSummary": "PI:11/12 | PII:4/4 | PIII:5/6",
+    "isAutoSubmitted": false
   },
   {
     "id": "sub_17chq_12B1TVK28_1795782288000",
@@ -3919,6 +3938,7 @@
     "part1Details": [],
     "part2Details": [],
     "part3Details": [],
-    "detailsSummary": "PI:11/12 | PII:3/4 | PIII:0/6"
+    "detailsSummary": "PI:11/12 | PII:3/4 | PIII:0/6",
+    "isAutoSubmitted": false
   }
 ]
