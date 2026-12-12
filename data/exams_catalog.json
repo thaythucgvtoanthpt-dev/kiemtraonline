@@ -38,15 +38,8 @@
     "shortId": "1lgsd",
     "examId": "exam_mx9uccfseqtu",
     "grade": "12",
-    "assignedClasses": [
-      "12B1TVK",
-      "12B2TVK"
-    ],
-    "assignedStudentCodes": [
-      "SON01",
-      "T1",
-      "T2"
-    ],
+    "assignedClasses": [],
+    "assignedStudentCodes": [],
     "openAt": "",
     "closeAt": "",
     "title": "TOAN-12 C2 BAI-3 1 ĐỀ-TEST-01 HDG",
@@ -59,7 +52,7 @@
     "isPublished": true,
     "publishedAt": "2026-12-05T03:17:43.703Z",
     "createdAt": "2026-12-05T03:16:27.256Z",
-    "updatedAt": "2026-12-05T03:17:51.193Z"
+    "updatedAt": "2026-12-12T08:01:27.610Z"
   },
   {
     "shortId": "rdlz5",
