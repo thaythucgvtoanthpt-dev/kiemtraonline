@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:58:54.848Z",
+  "updatedAt": "2026-12-12T08:00:05.542Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1525,31 +1525,6 @@
       "isPublished": true,
       "createdAt": "2026-11-21T14:27:15.000Z",
       "updatedAt": "2026-11-21T14:27:15.000Z"
-    },
-    {
-      "shortId": "yim3p",
-      "examId": "yim3p",
-      "grade": "12",
-      "assignedClasses": [
-        "12B1TVK",
-        "12B2TVK"
-      ],
-      "assignedStudentCodes": [
-        "T2",
-        "SON01"
-      ],
-      "openAt": "",
-      "closeAt": "",
-      "passcode": "",
-      "title": "TOAN12.CHUONG2.BAI2. Hệ tọa độ trong không gian",
-      "studentLink": "https://toanthaythuc.vercel.app/s/yim3p",
-      "directUrl": "/s/yim3p",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/yim3p.json",
-      "durationMinutes": 90,
-      "totalQuestions": 22,
-      "isPublished": true,
-      "createdAt": "2026-11-25T00:53:07.000Z",
-      "updatedAt": "2026-11-25T01:49:12.000Z"
     },
     {
       "shortId": "17chq",
@@ -5619,7 +5594,9 @@
     "on-tap-cki": 1795261696804,
     "on-ta": 1795261696804,
     "on-tap-cki-001": 1795261696804,
-    "on-t": 1795261696804
+    "on-t": 1795261696804,
+    "yim3p": 1797062402591,
+    "toan12-chuong2-bai2-he-toa-do-trong-khong-gian": 1797062402591
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
