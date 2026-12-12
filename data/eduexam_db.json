@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:00:24.057Z",
+  "updatedAt": "2026-12-12T08:01:23.452Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1385,10 +1385,7 @@
       "shortId": "1kwa5",
       "examId": "exam_mxa24cejvufg",
       "grade": "12",
-      "assignedClasses": [
-        "10B2TVK",
-        "10B3TVK"
-      ],
+      "assignedClasses": [],
       "assignedStudentCodes": [],
       "openAt": "",
       "closeAt": "",
@@ -1402,7 +1399,7 @@
       "isPublished": true,
       "publishedAt": "2026-12-05T07:00:46.317Z",
       "createdAt": "2026-12-05T06:54:10.891Z",
-      "updatedAt": "2026-12-05T07:08:02.207Z",
+      "updatedAt": "2026-12-12T08:01:22.217Z",
       "githubConfig": {
         "githubToken": "",
         "githubOwner": "thaythucgvtoanthpt-dev",
