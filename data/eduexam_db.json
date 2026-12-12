@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:00:16.038Z",
+  "updatedAt": "2026-12-12T08:00:20.578Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1544,25 +1544,6 @@
       "isPublished": true,
       "createdAt": "2026-11-25T01:51:25.000Z",
       "updatedAt": "2026-11-25T02:05:41.999Z"
-    },
-    {
-      "shortId": "1epw0",
-      "examId": "1epw0",
-      "grade": "10",
-      "assignedClasses": [],
-      "assignedStudentCodes": [],
-      "openAt": "",
-      "closeAt": "",
-      "passcode": "",
-      "title": "TOAN10.CHUONG4.BAI3. Tích vecto với một số",
-      "studentLink": "https://toanthaythuc.vercel.app/s/1epw0",
-      "directUrl": "/s/1epw0",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1epw0.json",
-      "durationMinutes": 90,
-      "totalQuestions": 22,
-      "isPublished": true,
-      "createdAt": "2026-11-29T12:40:26.000Z",
-      "updatedAt": "2026-11-29T12:40:26.000Z"
     }
   ],
   "exams": {},
@@ -5527,7 +5508,9 @@
     "schrg": 1797062408987,
     "toan10-chuong4-bai2-tong-hieu-cua-2-vecto": 1797062408987,
     "rneri": 1797062414497,
-    "toan11-chuong5-bai1-gioi-han-cua-day-so": 1797062414497
+    "toan11-chuong5-bai1-gioi-han-cua-day-so": 1797062414497,
+    "1epw0": 1797062419281,
+    "toan10-chuong4-bai3-tich-vecto-voi-mot-so": 1797062419281
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
