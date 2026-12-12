@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:00:20.578Z",
+  "updatedAt": "2026-12-12T08:00:24.057Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1789,33 +1789,6 @@
       "part2Details": [],
       "part3Details": [],
       "detailsSummary": "PI:11/12 | PII:4/4 | PIII:1/6",
-      "isAutoSubmitted": false
-    },
-    {
-      "id": "sub_1ux3u_T1_1795261589000",
-      "examId": "1ux3u",
-      "examTitle": "TOAN10.CHUONG4. Bài 1. VECTO 001",
-      "studentInfo": {
-        "studentId": "T1",
-        "fullName": "Test01",
-        "className": "TOÁN THẦY THÚC",
-        "schoolName": "Toán thầy Thúc"
-      },
-      "submittedAt": "2026-11-21T11:46:29.000Z",
-      "durationSeconds": 31,
-      "totalScore": 0.25,
-      "maxScore": 10,
-      "percentage": 3,
-      "part1Score": 0.25,
-      "part1Max": 3,
-      "part2Score": 0,
-      "part2Max": 4,
-      "part3Score": 0,
-      "part3Max": 3,
-      "part1Details": [],
-      "part2Details": [],
-      "part3Details": [],
-      "detailsSummary": "PI:1/12 | PII:0/4 | PIII:0/6",
       "isAutoSubmitted": false
     },
     {
@@ -5545,7 +5518,11 @@
     "sub_schrg_T1_1795614546000": 1797062408987,
     "subnat:T1|toan10c4bai2tonghieucua2vecto|359122909": 1797062408987,
     "subnat:T1|schrg|359122909": 1797062408987,
-    "subts:T1|359122909": 1797062408987
+    "subts:T1|359122909": 1797062408987,
+    "sub_1ux3u_T1_1795261589000": 1797062423760,
+    "subnat:T1|toan10c4bai1vecto001|359052318": 1797062423760,
+    "subnat:T1|1ux3u|359052318": 1797062423760,
+    "subts:T1|359052318": 1797062423760
   },
   "submissionsClearedAt": 0,
   "resetAt": 0,

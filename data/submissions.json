@@ -243,33 +243,6 @@
     "isAutoSubmitted": false
   },
   {
-    "id": "sub_1ux3u_T1_1795261589000",
-    "examId": "1ux3u",
-    "examTitle": "TOAN10.CHUONG4. Bài 1. VECTO 001",
-    "studentInfo": {
-      "studentId": "T1",
-      "fullName": "Test01",
-      "className": "TOÁN THẦY THÚC",
-      "schoolName": "Toán thầy Thúc"
-    },
-    "submittedAt": "2026-11-21T11:46:29.000Z",
-    "durationSeconds": 31,
-    "totalScore": 0.25,
-    "maxScore": 10,
-    "percentage": 3,
-    "part1Score": 0.25,
-    "part1Max": 3,
-    "part2Score": 0,
-    "part2Max": 4,
-    "part3Score": 0,
-    "part3Max": 3,
-    "part1Details": [],
-    "part2Details": [],
-    "part3Details": [],
-    "detailsSummary": "PI:1/12 | PII:0/4 | PIII:0/6",
-    "isAutoSubmitted": false
-  },
-  {
     "id": "sub_czp4t_10B3TVK13_1795343089000",
     "examId": "czp4t",
     "examTitle": "TOAN10.CHUONG4.BAI1. Khái niệm Vecto",
