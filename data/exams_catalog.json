@@ -164,25 +164,6 @@
     "updatedAt": "2026-11-25T02:05:41.999Z"
   },
   {
-    "shortId": "rneri",
-    "examId": "rneri",
-    "grade": "11",
-    "assignedClasses": [],
-    "assignedStudentCodes": [],
-    "openAt": "",
-    "closeAt": "",
-    "passcode": "",
-    "title": "TOAN11.CHUONG5.BAI1. Giới hạn của dãy số.",
-    "studentLink": "https://toanthaythuc.vercel.app/s/rneri",
-    "directUrl": "/s/rneri",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rneri.json",
-    "durationMinutes": 90,
-    "totalQuestions": 22,
-    "isPublished": true,
-    "createdAt": "2026-11-26T09:50:14.000Z",
-    "updatedAt": "2026-11-26T09:50:14.000Z"
-  },
-  {
     "shortId": "1epw0",
     "examId": "1epw0",
     "grade": "10",

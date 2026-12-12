@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:00:10.651Z",
+  "updatedAt": "2026-12-12T08:00:16.038Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1544,25 +1544,6 @@
       "isPublished": true,
       "createdAt": "2026-11-25T01:51:25.000Z",
       "updatedAt": "2026-11-25T02:05:41.999Z"
-    },
-    {
-      "shortId": "rneri",
-      "examId": "rneri",
-      "grade": "11",
-      "assignedClasses": [],
-      "assignedStudentCodes": [],
-      "openAt": "",
-      "closeAt": "",
-      "passcode": "",
-      "title": "TOAN11.CHUONG5.BAI1. Giới hạn của dãy số.",
-      "studentLink": "https://toanthaythuc.vercel.app/s/rneri",
-      "directUrl": "/s/rneri",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rneri.json",
-      "durationMinutes": 90,
-      "totalQuestions": 22,
-      "isPublished": true,
-      "createdAt": "2026-11-26T09:50:14.000Z",
-      "updatedAt": "2026-11-26T09:50:14.000Z"
     },
     {
       "shortId": "1epw0",
@@ -5544,7 +5525,9 @@
     "yim3p": 1797062402591,
     "toan12-chuong2-bai2-he-toa-do-trong-khong-gian": 1797062402591,
     "schrg": 1797062408987,
-    "toan10-chuong4-bai2-tong-hieu-cua-2-vecto": 1797062408987
+    "toan10-chuong4-bai2-tong-hieu-cua-2-vecto": 1797062408987,
+    "rneri": 1797062414497,
+    "toan11-chuong5-bai1-gioi-han-cua-day-so": 1797062414497
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
