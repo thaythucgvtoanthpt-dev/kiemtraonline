@@ -3,7 +3,10 @@
     "shortId": "1kwa5",
     "examId": "exam_mxa24cejvufg",
     "grade": "12",
-    "assignedClasses": [],
+    "assignedClasses": [
+      "10B2TVK",
+      "10B3TVK"
+    ],
     "assignedStudentCodes": [],
     "openAt": "",
     "closeAt": "",
@@ -17,22 +20,7 @@
     "isPublished": true,
     "publishedAt": "2026-12-05T07:00:46.317Z",
     "createdAt": "2026-12-05T06:54:10.891Z",
-    "updatedAt": "2026-12-12T08:01:33.261Z",
-    "githubConfig": {
-      "githubToken": "",
-      "githubOwner": "thaythucgvtoanthpt-dev",
-      "githubRepo": "tuhoconline",
-      "githubBranch": "main",
-      "githubPath": "exams",
-      "githubDbPath": "data/eduexam_db.json",
-      "githubAutoSync": true,
-      "githubConfigured": true,
-      "githubTokenSource": "env",
-      "githubTokenPreview": "ghp_rAegD2...WdiM",
-      "googleSheetSpreadsheetUrl": "",
-      "googleSheetWebhookUrl": "",
-      "googleSheetAutoSync": false
-    }
+    "updatedAt": "2026-12-12T08:04:46.639Z"
   },
   {
     "shortId": "1lgsd",
