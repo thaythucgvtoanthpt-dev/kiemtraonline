@@ -2,7 +2,7 @@
   {
     "shortId": "1kwa5",
     "examId": "exam_mxa24cejvufg",
-    "grade": "12",
+    "grade": "10",
     "assignedClasses": [
       "10B2TVK",
       "10B3TVK"
@@ -13,14 +13,14 @@
     "title": "C4.B9.01.TOAN-10 C4 B3 1 ĐỀ-TEST-01 TÍCH-VECTO-VỚI-1-SỐ HDG",
     "studentLink": "https://toanthaythuc.vercel.app/s/1kwa5",
     "directUrl": "https://toanthaythuc.vercel.app/s/1kwa5",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/tuhoconline/main/exams/1kwa5.json",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1kwa5.json",
     "durationMinutes": 45,
     "totalQuestions": 22,
     "passcode": "",
     "isPublished": true,
     "publishedAt": "2026-12-05T07:00:46.317Z",
     "createdAt": "2026-12-05T06:54:10.891Z",
-    "updatedAt": "2026-12-12T08:06:02.879Z"
+    "updatedAt": "2026-12-12T08:07:14.845Z"
   },
   {
     "shortId": "1lgsd",
