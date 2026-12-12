@@ -1,5 +1,70 @@
 [
   {
+    "shortId": "1kwa5",
+    "examId": "exam_mxa24cejvufg",
+    "grade": "12",
+    "assignedClasses": [
+      "10B2TVK",
+      "10B3TVK"
+    ],
+    "assignedStudentCodes": [],
+    "openAt": "",
+    "closeAt": "",
+    "title": "C4.B9.01.TOAN-10 C4 B3 1 ĐỀ-TEST-01 TÍCH-VECTO-VỚI-1-SỐ HDG",
+    "studentLink": "https://toanthaythuc.vercel.app/s/1kwa5",
+    "directUrl": "https://toanthaythuc.vercel.app/s/1kwa5",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/tuhoconline/main/exams/1kwa5.json",
+    "durationMinutes": 45,
+    "totalQuestions": 22,
+    "passcode": "",
+    "isPublished": true,
+    "publishedAt": "2026-12-05T07:00:46.317Z",
+    "createdAt": "2026-12-05T06:54:10.891Z",
+    "updatedAt": "2026-12-05T07:08:02.207Z",
+    "githubConfig": {
+      "githubToken": "",
+      "githubOwner": "thaythucgvtoanthpt-dev",
+      "githubRepo": "tuhoconline",
+      "githubBranch": "main",
+      "githubPath": "exams",
+      "githubDbPath": "data/eduexam_db.json",
+      "githubAutoSync": true,
+      "githubConfigured": true,
+      "githubTokenSource": "env",
+      "githubTokenPreview": "ghp_rAegD2...WdiM",
+      "googleSheetSpreadsheetUrl": "",
+      "googleSheetWebhookUrl": "",
+      "googleSheetAutoSync": false
+    }
+  },
+  {
+    "shortId": "1lgsd",
+    "examId": "exam_mx9uccfseqtu",
+    "grade": "12",
+    "assignedClasses": [
+      "12B1TVK",
+      "12B2TVK"
+    ],
+    "assignedStudentCodes": [
+      "SON01",
+      "T1",
+      "T2"
+    ],
+    "openAt": "",
+    "closeAt": "",
+    "title": "TOAN-12 C2 BAI-3 1 ĐỀ-TEST-01 HDG",
+    "studentLink": "https://toanthaythuc.vercel.app/s/1lgsd",
+    "directUrl": "https://toanthaythuc.vercel.app/s/1lgsd",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/tuhoconline/main/exams/1lgsd.json",
+    "durationMinutes": 45,
+    "totalQuestions": 22,
+    "passcode": "",
+    "isPublished": true,
+    "publishedAt": "2026-12-05T03:17:43.703Z",
+    "createdAt": "2026-12-05T03:16:27.256Z",
+    "updatedAt": "2026-12-05T03:17:51.193Z"
+  },
+  {
     "shortId": "rdlz5",
     "examId": "exam_mwgkpeio1rsn",
     "grade": "12",
