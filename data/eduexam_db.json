@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:01:30.341Z",
+  "updatedAt": "2026-12-12T08:01:35.243Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1399,7 +1399,7 @@
       "isPublished": true,
       "publishedAt": "2026-12-05T07:00:46.317Z",
       "createdAt": "2026-12-05T06:54:10.891Z",
-      "updatedAt": "2026-12-12T08:01:22.217Z",
+      "updatedAt": "2026-12-12T08:01:33.261Z",
       "githubConfig": {
         "githubToken": "",
         "githubOwner": "thaythucgvtoanthpt-dev",
