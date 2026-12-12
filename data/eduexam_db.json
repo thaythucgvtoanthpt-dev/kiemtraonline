@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:00:05.542Z",
+  "updatedAt": "2026-12-12T08:00:10.651Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1544,33 +1544,6 @@
       "isPublished": true,
       "createdAt": "2026-11-25T01:51:25.000Z",
       "updatedAt": "2026-11-25T02:05:41.999Z"
-    },
-    {
-      "shortId": "schrg",
-      "examId": "schrg",
-      "grade": "10",
-      "assignedClasses": [
-        "10B3TVK",
-        "10B2TVK"
-      ],
-      "assignedStudentCodes": [
-        "DIEP",
-        "PHONG",
-        "T1",
-        "T2"
-      ],
-      "openAt": "",
-      "closeAt": "",
-      "passcode": "",
-      "title": "TOAN10.CHUONG4.BAI2. Tổng hiệu của 2 vecto",
-      "studentLink": "https://toanthaythuc.vercel.app/s/schrg",
-      "directUrl": "/s/schrg",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/schrg.json",
-      "durationMinutes": 90,
-      "totalQuestions": 22,
-      "isPublished": true,
-      "createdAt": "2026-11-26T03:20:35.000Z",
-      "updatedAt": "2026-11-26T03:20:35.000Z"
     },
     {
       "shortId": "rneri",
@@ -5178,33 +5151,6 @@
       "isAutoSubmitted": false
     },
     {
-      "id": "sub_schrg_T1_1795614546000",
-      "examId": "schrg",
-      "examTitle": "TOAN10.CHUONG4.BAI2. Tổng hiệu của 2 vecto",
-      "studentInfo": {
-        "studentId": "T1",
-        "fullName": "Test01",
-        "className": "TOÁN THẦY THÚC",
-        "schoolName": "Toán thầy Thúc"
-      },
-      "submittedAt": "2026-11-25T13:49:06.000Z",
-      "durationSeconds": 38,
-      "totalScore": 0.75,
-      "maxScore": 10,
-      "percentage": 8,
-      "part1Score": 0.75,
-      "part1Max": 3,
-      "part2Score": 0,
-      "part2Max": 4,
-      "part3Score": 0,
-      "part3Max": 3,
-      "part1Details": [],
-      "part2Details": [],
-      "part3Details": [],
-      "detailsSummary": "PI:3/12 | PII:0/4 | PIII:0/6",
-      "isAutoSubmitted": false
-    },
-    {
       "id": "sub_17chq_12B1TVK24_1795614566000",
       "examId": "17chq",
       "examTitle": "TOAN12.CHUONG2.BAI2. Hệ tọa độ không gian",
@@ -5596,7 +5542,9 @@
     "on-tap-cki-001": 1795261696804,
     "on-t": 1795261696804,
     "yim3p": 1797062402591,
-    "toan12-chuong2-bai2-he-toa-do-trong-khong-gian": 1797062402591
+    "toan12-chuong2-bai2-he-toa-do-trong-khong-gian": 1797062402591,
+    "schrg": 1797062408987,
+    "toan10-chuong4-bai2-tong-hieu-cua-2-vecto": 1797062408987
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
@@ -5627,7 +5575,11 @@
     "sub_e2e_1796104773127": 1796104778396,
     "subnat:12A1TEST|teste2ee2eaemug|359220955": 1796104778396,
     "subnat:12A1TEST|e2eaemug|359220955": 1796104778396,
-    "subts:12A1TEST|359220955": 1796104778396
+    "subts:12A1TEST|359220955": 1796104778396,
+    "sub_schrg_T1_1795614546000": 1797062408987,
+    "subnat:T1|toan10c4bai2tonghieucua2vecto|359122909": 1797062408987,
+    "subnat:T1|schrg|359122909": 1797062408987,
+    "subts:T1|359122909": 1797062408987
   },
   "submissionsClearedAt": 0,
   "resetAt": 0,

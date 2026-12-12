@@ -164,33 +164,6 @@
     "updatedAt": "2026-11-25T02:05:41.999Z"
   },
   {
-    "shortId": "schrg",
-    "examId": "schrg",
-    "grade": "10",
-    "assignedClasses": [
-      "10B3TVK",
-      "10B2TVK"
-    ],
-    "assignedStudentCodes": [
-      "DIEP",
-      "PHONG",
-      "T1",
-      "T2"
-    ],
-    "openAt": "",
-    "closeAt": "",
-    "passcode": "",
-    "title": "TOAN10.CHUONG4.BAI2. Tổng hiệu của 2 vecto",
-    "studentLink": "https://toanthaythuc.vercel.app/s/schrg",
-    "directUrl": "/s/schrg",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/schrg.json",
-    "durationMinutes": 90,
-    "totalQuestions": 22,
-    "isPublished": true,
-    "createdAt": "2026-11-26T03:20:35.000Z",
-    "updatedAt": "2026-11-26T03:20:35.000Z"
-  },
-  {
     "shortId": "rneri",
     "examId": "rneri",
     "grade": "11",

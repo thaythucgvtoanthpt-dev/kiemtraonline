@@ -3564,33 +3564,6 @@
     "isAutoSubmitted": false
   },
   {
-    "id": "sub_schrg_T1_1795614546000",
-    "examId": "schrg",
-    "examTitle": "TOAN10.CHUONG4.BAI2. Tổng hiệu của 2 vecto",
-    "studentInfo": {
-      "studentId": "T1",
-      "fullName": "Test01",
-      "className": "TOÁN THẦY THÚC",
-      "schoolName": "Toán thầy Thúc"
-    },
-    "submittedAt": "2026-11-25T13:49:06.000Z",
-    "durationSeconds": 38,
-    "totalScore": 0.75,
-    "maxScore": 10,
-    "percentage": 8,
-    "part1Score": 0.75,
-    "part1Max": 3,
-    "part2Score": 0,
-    "part2Max": 4,
-    "part3Score": 0,
-    "part3Max": 3,
-    "part1Details": [],
-    "part2Details": [],
-    "part3Details": [],
-    "detailsSummary": "PI:3/12 | PII:0/4 | PIII:0/6",
-    "isAutoSubmitted": false
-  },
-  {
     "id": "sub_17chq_12B1TVK24_1795614566000",
     "examId": "17chq",
     "examTitle": "TOAN12.CHUONG2.BAI2. Hệ tọa độ không gian",
