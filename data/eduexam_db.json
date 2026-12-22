@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:57:58.269Z",
+  "updatedAt": "2026-12-22T06:58:49.621Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1381,6 +1381,31 @@
     }
   ],
   "examsCatalog": [
+    {
+      "shortId": "1hmt8",
+      "examId": "exam_mxyalenq3kap",
+      "title": "002.ĐỀ KHẢO SÁT LẦN 1 BẮC NINH NĂM 2024- 2025- TỔ 28EQU",
+      "grade": "12",
+      "assignedClasses": [],
+      "assignedStudentCodes": [
+        "SON01",
+        "T2",
+        "T1"
+      ],
+      "openAt": "",
+      "closeAt": "",
+      "durationMinutes": 90,
+      "totalQuestions": 22,
+      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1hmt8.json",
+      "studentLink": "https://toanthaythuc.vercel.app/s/1hmt8",
+      "isPublished": true,
+      "createdAt": "2026-12-22T05:57:52.118Z",
+      "publishedAt": "2026-12-22T05:58:14.754Z",
+      "source": "github-upload",
+      "updatedAt": "2026-12-22T06:58:48.562Z",
+      "passcode": "",
+      "directUrl": "/s/1hmt8"
+    },
     {
       "shortId": "1kwa5",
       "examId": "exam_mxa24cejvufg",
