@@ -22,7 +22,8 @@
     "source": "github-upload",
     "updatedAt": "2026-12-22T06:58:48.562Z",
     "passcode": "",
-    "directUrl": "/s/1hmt8"
+    "directUrl": "/s/1hmt8",
+    "allowOpenLinkAccess": false
   },
   {
     "shortId": "1kwa5",
@@ -45,7 +46,8 @@
     "isPublished": true,
     "publishedAt": "2026-12-05T07:00:46.317Z",
     "createdAt": "2026-12-05T06:54:10.891Z",
-    "updatedAt": "2026-12-12T08:07:14.845Z"
+    "updatedAt": "2026-12-12T08:07:14.845Z",
+    "allowOpenLinkAccess": false
   },
   {
     "shortId": "1lgsd",
@@ -72,7 +74,8 @@
     "isPublished": true,
     "publishedAt": "2026-12-05T03:17:43.703Z",
     "createdAt": "2026-12-05T03:16:27.256Z",
-    "updatedAt": "2026-12-12T08:07:35.848Z"
+    "updatedAt": "2026-12-12T08:07:35.848Z",
+    "allowOpenLinkAccess": false
   },
   {
     "shortId": "rdlz5",
@@ -98,7 +101,8 @@
     "createdAt": "2026-11-14T15:41:21.216Z",
     "updatedAt": "2026-11-15T01:17:00.112Z",
     "passcode": "",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rdlz5.json"
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rdlz5.json",
+    "allowOpenLinkAccess": false
   },
   {
     "shortId": "czp4t",
@@ -127,7 +131,8 @@
     "totalQuestions": 22,
     "isPublished": true,
     "createdAt": "2026-11-21T14:01:45.000Z",
-    "updatedAt": "2026-11-21T14:01:45.000Z"
+    "updatedAt": "2026-11-21T14:01:45.000Z",
+    "allowOpenLinkAccess": false
   },
   {
     "shortId": "1o540",
@@ -152,7 +157,8 @@
     "totalQuestions": 22,
     "isPublished": true,
     "createdAt": "2026-11-21T14:27:15.000Z",
-    "updatedAt": "2026-11-21T14:27:15.000Z"
+    "updatedAt": "2026-11-21T14:27:15.000Z",
+    "allowOpenLinkAccess": false
   },
   {
     "shortId": "17chq",
@@ -171,6 +177,7 @@
     "totalQuestions": 22,
     "isPublished": true,
     "createdAt": "2026-11-25T01:51:25.000Z",
-    "updatedAt": "2026-11-25T02:05:41.999Z"
+    "updatedAt": "2026-11-25T02:05:41.999Z",
+    "allowOpenLinkAccess": false
   }
 ]
