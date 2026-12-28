@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:06:55.118Z",
+  "updatedAt": "2026-12-28T03:12:18.002Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1405,7 +1405,8 @@
       "updatedAt": "2026-12-22T06:58:48.562Z",
       "passcode": "",
       "directUrl": "/s/1hmt8",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     },
     {
       "shortId": "1kwa5",
@@ -1429,7 +1430,8 @@
       "publishedAt": "2026-12-05T07:00:46.317Z",
       "createdAt": "2026-12-05T06:54:10.891Z",
       "updatedAt": "2026-12-12T08:07:14.845Z",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     },
     {
       "shortId": "1lgsd",
@@ -1457,7 +1459,8 @@
       "publishedAt": "2026-12-05T03:17:43.703Z",
       "createdAt": "2026-12-05T03:16:27.256Z",
       "updatedAt": "2026-12-12T08:07:35.848Z",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     },
     {
       "shortId": "rdlz5",
@@ -1484,7 +1487,8 @@
       "updatedAt": "2026-11-15T01:17:00.112Z",
       "passcode": "",
       "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/rdlz5.json",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     },
     {
       "shortId": "czp4t",
@@ -1514,7 +1518,8 @@
       "isPublished": true,
       "createdAt": "2026-11-21T14:01:45.000Z",
       "updatedAt": "2026-11-21T14:01:45.000Z",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     },
     {
       "shortId": "1o540",
@@ -1540,7 +1545,8 @@
       "isPublished": true,
       "createdAt": "2026-11-21T14:27:15.000Z",
       "updatedAt": "2026-11-21T14:27:15.000Z",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     },
     {
       "shortId": "17chq",
@@ -1560,7 +1566,8 @@
       "isPublished": true,
       "createdAt": "2026-11-25T01:51:25.000Z",
       "updatedAt": "2026-11-25T02:05:41.999Z",
-      "allowOpenLinkAccess": false
+      "allowOpenLinkAccess": false,
+      "proctoringMode": "strict"
     }
   ],
   "exams": {},
