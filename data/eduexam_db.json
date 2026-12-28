@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:17:52.700Z",
+  "updatedAt": "2026-12-28T03:22:54.697Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -5434,6 +5434,7 @@
       "isAutoSubmitted": false
     }
   ],
+  "deletedStudents": {},
   "deletedExams": {
     "b76ecf0": 1795261679720,
     "exam_mw6h3c3ben0p": 1795261679720,
@@ -5526,6 +5527,7 @@
     "subts:T1|359052318": 1797062423760
   },
   "submissionsClearedAt": 0,
+  "resetAt": 0,
   "publicConfig": {
     "googleSheetSpreadsheetUrl": "https://docs.google.com/spreadsheets/d/1rTmNYDymS0hU91ZccfhVc5qIiR2-mKMH_3lLGw-8Axw/edit?gid=1467133952#gid=1467133952",
     "googleSheetWebhookUrl": "https://script.google.com/macros/s/AKfycbxUMrBrGHbIOCrKC500hDljjGnrFe3Kxao3fbvgs2MJSQiQe3VNx9E5nHO-VhcsB9DTkA/exec"
