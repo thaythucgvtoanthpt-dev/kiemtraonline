@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T04:08:22.580Z",
+  "updatedAt": "2026-12-28T04:10:11.899Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1381,6 +1381,29 @@
     }
   ],
   "examsCatalog": [
+    {
+      "shortId": "ro3p7",
+      "examId": "exam_my6rda6alfg4",
+      "grade": "TNTHPT",
+      "assignedClasses": [],
+      "assignedStudentCodes": [],
+      "allowOpenLinkAccess": true,
+      "proctoringMode": "free",
+      "openAt": "",
+      "closeAt": "",
+      "title": "002.ĐỀ KHẢO SÁT LẦN 1 BẮC NINH",
+      "durationMinutes": 90,
+      "totalQuestions": 22,
+      "passcode": "",
+      "studentLink": "https://kt.thaythucgvtoanthpt.workers.dev/s/ro3p7",
+      "directUrl": "https://kt.thaythucgvtoanthpt.workers.dev/s/ro3p7",
+      "githubPagesUrl": "https://kt.thaythucgvtoanthpt.workers.dev/s/ro3p7",
+      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/ro3p7.json",
+      "createdAt": "2026-12-28T04:09:35.938Z",
+      "updatedAt": "2026-12-28T04:10:11.252Z",
+      "isPublished": true,
+      "publishedAt": "2026-12-28T04:10:05.768Z"
+    },
     {
       "shortId": "1kwa5",
       "examId": "exam_mxa24cejvufg",
@@ -5434,7 +5457,6 @@
       "isAutoSubmitted": false
     }
   ],
-  "deletedStudents": {},
   "deletedExams": {
     "b76ecf0": 1795261679720,
     "exam_mw6h3c3ben0p": 1795261679720,
@@ -5527,7 +5549,6 @@
     "subts:T1|359052318": 1797062423760
   },
   "submissionsClearedAt": 0,
-  "resetAt": 0,
   "publicConfig": {
     "googleSheetSpreadsheetUrl": "https://docs.google.com/spreadsheets/d/1rTmNYDymS0hU91ZccfhVc5qIiR2-mKMH_3lLGw-8Axw/edit?gid=1467133952#gid=1467133952",
     "googleSheetWebhookUrl": "https://script.google.com/macros/s/AKfycbxUMrBrGHbIOCrKC500hDljjGnrFe3Kxao3fbvgs2MJSQiQe3VNx9E5nHO-VhcsB9DTkA/exec"
