@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:08:43.637Z",
+  "updatedAt": "2026-12-29T07:08:57.771Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1382,31 +1382,6 @@
   ],
   "examsCatalog": [
     {
-      "shortId": "1kwa5",
-      "examId": "exam_mxa24cejvufg",
-      "grade": "10",
-      "assignedClasses": [
-        "10B2TVK",
-        "10B3TVK"
-      ],
-      "assignedStudentCodes": [],
-      "openAt": "",
-      "closeAt": "",
-      "title": "C4.B9.01.TOAN-10 C4 B3 1 ĐỀ-TEST-01 TÍCH-VECTO-VỚI-1-SỐ HDG",
-      "studentLink": "https://toanthaythuc.vercel.app/s/1kwa5",
-      "directUrl": "https://toanthaythuc.vercel.app/s/1kwa5",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1kwa5.json",
-      "durationMinutes": 45,
-      "totalQuestions": 22,
-      "passcode": "",
-      "isPublished": true,
-      "publishedAt": "2026-12-05T07:00:46.317Z",
-      "createdAt": "2026-12-05T06:54:10.891Z",
-      "updatedAt": "2026-12-12T08:07:14.845Z",
-      "allowOpenLinkAccess": false,
-      "proctoringMode": "strict"
-    },
-    {
       "shortId": "1fttn",
       "examId": "exam_my8czl3vwe83",
       "grade": "12",
@@ -1506,7 +1481,10 @@
     "toan10chuong4bai1khainiemvecto": 1798528105422,
     "rdlz5": 1798528121671,
     "exam_mwgkpeio1rsn": 1798528121671,
-    "toan12chuong2bai1vectotrongkhonggian": 1798528121671
+    "toan12chuong2bai1vectotrongkhonggian": 1798528121671,
+    "1kwa5": 1798528135876,
+    "exam_mxa24cejvufg": 1798528135876,
+    "c4b901toan10c4b31detest01tichvectovoi1sohdg": 1798528135876
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
