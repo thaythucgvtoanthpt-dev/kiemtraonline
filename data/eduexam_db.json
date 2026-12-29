@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:07:14.017Z",
+  "updatedAt": "2026-12-29T07:07:29.655Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1403,35 +1403,6 @@
       "publishedAt": "2026-12-05T07:00:46.317Z",
       "createdAt": "2026-12-05T06:54:10.891Z",
       "updatedAt": "2026-12-12T08:07:14.845Z",
-      "allowOpenLinkAccess": false,
-      "proctoringMode": "strict"
-    },
-    {
-      "shortId": "1lgsd",
-      "examId": "exam_mx9uccfseqtu",
-      "grade": "12",
-      "assignedClasses": [
-        "12B1TVK",
-        "12B2TVK"
-      ],
-      "assignedStudentCodes": [
-        "SON01",
-        "T1",
-        "T2"
-      ],
-      "openAt": "",
-      "closeAt": "",
-      "title": "TOAN-12 C2 BAI-3 1 ĐỀ-TEST-01 HDG",
-      "studentLink": "https://toanthaythuc.vercel.app/s/1lgsd",
-      "directUrl": "https://toanthaythuc.vercel.app/s/1lgsd",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1lgsd.json",
-      "durationMinutes": 45,
-      "totalQuestions": 22,
-      "passcode": "",
-      "isPublished": true,
-      "publishedAt": "2026-12-05T03:17:43.703Z",
-      "createdAt": "2026-12-05T03:16:27.256Z",
-      "updatedAt": "2026-12-12T08:07:35.848Z",
       "allowOpenLinkAccess": false,
       "proctoringMode": "strict"
     },
@@ -5516,7 +5487,10 @@
     "exam_mxyalenq3kap": 1798427831413,
     "ro3p7": 1798524970666,
     "exam_my6rda6alfg4": 1798524970666,
-    "002dekhaosatlan1bacninh": 1798524970666
+    "002dekhaosatlan1bacninh": 1798524970666,
+    "1lgsd": 1798528047794,
+    "exam_mx9uccfseqtu": 1798528047794,
+    "toan12c2bai31detest01hdg": 1798528047794
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
@@ -5558,9 +5532,5 @@
     "subts:T1|359052318": 1797062423760
   },
   "submissionsClearedAt": 0,
-  "resetAt": 0,
-  "publicConfig": {
-    "googleSheetSpreadsheetUrl": "https://docs.google.com/spreadsheets/d/1rTmNYDymS0hU91ZccfhVc5qIiR2-mKMH_3lLGw-8Axw/edit?gid=1467133952#gid=1467133952",
-    "googleSheetWebhookUrl": "https://script.google.com/macros/s/AKfycbxUMrBrGHbIOCrKC500hDljjGnrFe3Kxao3fbvgs2MJSQiQe3VNx9E5nHO-VhcsB9DTkA/exec"
-  }
+  "resetAt": 0
 }
