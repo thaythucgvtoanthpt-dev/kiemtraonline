@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:07:51.068Z",
+  "updatedAt": "2026-12-29T07:08:07.094Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1462,33 +1462,6 @@
       "isPublished": true,
       "createdAt": "2026-11-21T14:01:45.000Z",
       "updatedAt": "2026-11-21T14:01:45.000Z",
-      "allowOpenLinkAccess": false,
-      "proctoringMode": "strict"
-    },
-    {
-      "shortId": "1o540",
-      "examId": "exam_mwqi3gogalkk",
-      "grade": "11",
-      "assignedClasses": [
-        "TEST"
-      ],
-      "assignedStudentCodes": [
-        "UYEN",
-        "BNGAN",
-        "T1"
-      ],
-      "openAt": "",
-      "closeAt": "",
-      "passcode": "",
-      "title": "TOAN11.CHUONG4.BAI1. Đại cương về đường thẳng và mặt phẳng",
-      "studentLink": "https://toanthaythuc.vercel.app/s/1o540",
-      "directUrl": "/s/1o540",
-      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1o540.json",
-      "durationMinutes": 90,
-      "totalQuestions": 22,
-      "isPublished": true,
-      "createdAt": "2026-11-21T14:27:15.000Z",
-      "updatedAt": "2026-11-21T14:27:15.000Z",
       "allowOpenLinkAccess": false,
       "proctoringMode": "strict"
     },
@@ -4932,7 +4905,10 @@
     "toan12c2bai31detest01hdg": 1798528047794,
     "17chq": 1798528068973,
     "exam_mwvgv6anv7sk": 1798528068973,
-    "toan12chuong2bai2hetoadokhonggian": 1798528068973
+    "toan12chuong2bai2hetoadokhonggian": 1798528068973,
+    "1o540": 1798528084563,
+    "exam_mwqi3gogalkk": 1798528084563,
+    "toan11chuong4bai1daicuongveduongthangvamatphang": 1798528084563
   },
   "deletedSubmissions": {
     "sub_rdlz5_T2_1795184074000": 1795228287590,
