@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:16:13.421Z",
+  "updatedAt": "2026-12-29T06:32:56.164Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -5530,5 +5530,9 @@
     "subts:T1|359052318": 1797062423760
   },
   "submissionsClearedAt": 0,
-  "resetAt": 0
+  "resetAt": 0,
+  "publicConfig": {
+    "googleSheetSpreadsheetUrl": "https://docs.google.com/spreadsheets/d/1rTmNYDymS0hU91ZccfhVc5qIiR2-mKMH_3lLGw-8Axw/edit?gid=1467133952#gid=1467133952",
+    "googleSheetWebhookUrl": "https://script.google.com/macros/s/AKfycbxUMrBrGHbIOCrKC500hDljjGnrFe3Kxao3fbvgs2MJSQiQe3VNx9E5nHO-VhcsB9DTkA/exec"
+  }
 }
