@@ -84,33 +84,6 @@
     "proctoringMode": "strict"
   },
   {
-    "shortId": "1o540",
-    "examId": "exam_mwqi3gogalkk",
-    "grade": "11",
-    "assignedClasses": [
-      "TEST"
-    ],
-    "assignedStudentCodes": [
-      "UYEN",
-      "BNGAN",
-      "T1"
-    ],
-    "openAt": "",
-    "closeAt": "",
-    "passcode": "",
-    "title": "TOAN11.CHUONG4.BAI1. Đại cương về đường thẳng và mặt phẳng",
-    "studentLink": "https://toanthaythuc.vercel.app/s/1o540",
-    "directUrl": "/s/1o540",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1o540.json",
-    "durationMinutes": 90,
-    "totalQuestions": 22,
-    "isPublished": true,
-    "createdAt": "2026-11-21T14:27:15.000Z",
-    "updatedAt": "2026-11-21T14:27:15.000Z",
-    "allowOpenLinkAccess": false,
-    "proctoringMode": "strict"
-  },
-  {
     "shortId": "1fttn",
     "examId": "exam_my8czl3vwe83",
     "grade": "12",
