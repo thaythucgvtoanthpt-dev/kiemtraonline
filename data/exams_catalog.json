@@ -1,33 +1,5 @@
 [
   {
-    "shortId": "1fttn",
-    "examId": "exam_my8czl3vwe83",
-    "grade": "12",
-    "assignedClasses": [
-      "12B1TVK",
-      "12B2TVK",
-      "TEST"
-    ],
-    "assignedStudentCodes": [
-      "T1"
-    ],
-    "allowOpenLinkAccess": true,
-    "proctoringMode": "free",
-    "openAt": "",
-    "closeAt": "",
-    "title": "ÔN KIÊM TRA CKI - ĐỀ SỐ 0001",
-    "studentLink": "https://kt.thaythucgvtoanthpt.workers.dev/s/1fttn",
-    "directUrl": "https://kt.thaythucgvtoanthpt.workers.dev/s/1fttn",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1fttn.json",
-    "durationMinutes": 90,
-    "totalQuestions": 22,
-    "passcode": "",
-    "isPublished": true,
-    "publishedAt": "2026-12-29T07:03:37.410Z",
-    "createdAt": "2026-12-29T07:02:34.651Z",
-    "updatedAt": "2026-12-29T07:03:40.289Z"
-  },
-  {
     "shortId": "1kwa5",
     "examId": "exam_mxa24cejvufg",
     "grade": "10",
@@ -187,5 +159,33 @@
     "updatedAt": "2026-11-25T02:05:41.999Z",
     "allowOpenLinkAccess": false,
     "proctoringMode": "strict"
+  },
+  {
+    "shortId": "1fttn",
+    "examId": "exam_my8czl3vwe83",
+    "grade": "12",
+    "assignedClasses": [
+      "12B1TVK",
+      "12B2TVK",
+      "TEST"
+    ],
+    "assignedStudentCodes": [
+      "T1"
+    ],
+    "allowOpenLinkAccess": true,
+    "proctoringMode": "free",
+    "openAt": "",
+    "closeAt": "",
+    "title": "ÔN KIÊM TRA CKI - ĐỀ SỐ 0001",
+    "studentLink": "https://kt.thaythucgvtoanthpt.workers.dev/s/1fttn",
+    "directUrl": "https://kt.thaythucgvtoanthpt.workers.dev/s/1fttn",
+    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1fttn.json",
+    "durationMinutes": 90,
+    "totalQuestions": 22,
+    "passcode": "",
+    "isPublished": true,
+    "publishedAt": "2026-12-29T07:03:37.410Z",
+    "createdAt": "2026-12-29T07:02:34.651Z",
+    "updatedAt": "2026-12-29T07:03:40.289Z"
   }
 ]
