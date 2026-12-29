@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:01:45.429Z",
+  "updatedAt": "2026-12-29T07:03:44.874Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1381,6 +1381,34 @@
     }
   ],
   "examsCatalog": [
+    {
+      "shortId": "1fttn",
+      "examId": "exam_my8czl3vwe83",
+      "grade": "12",
+      "assignedClasses": [
+        "12B1TVK",
+        "12B2TVK",
+        "TEST"
+      ],
+      "assignedStudentCodes": [
+        "T1"
+      ],
+      "allowOpenLinkAccess": true,
+      "proctoringMode": "free",
+      "openAt": "",
+      "closeAt": "",
+      "title": "ÔN KIÊM TRA CKI - ĐỀ SỐ 0001",
+      "studentLink": "https://kt.thaythucgvtoanthpt.workers.dev/s/1fttn",
+      "directUrl": "https://kt.thaythucgvtoanthpt.workers.dev/s/1fttn",
+      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1fttn.json",
+      "durationMinutes": 90,
+      "totalQuestions": 22,
+      "passcode": "",
+      "isPublished": true,
+      "publishedAt": "2026-12-29T07:03:37.410Z",
+      "createdAt": "2026-12-29T07:02:34.651Z",
+      "updatedAt": "2026-12-29T07:03:40.289Z"
+    },
     {
       "shortId": "1kwa5",
       "examId": "exam_mxa24cejvufg",
@@ -5530,9 +5558,5 @@
     "subts:T1|359052318": 1797062423760
   },
   "submissionsClearedAt": 0,
-  "resetAt": 0,
-  "publicConfig": {
-    "googleSheetSpreadsheetUrl": "https://docs.google.com/spreadsheets/d/1rTmNYDymS0hU91ZccfhVc5qIiR2-mKMH_3lLGw-8Axw/edit?gid=1467133952#gid=1467133952",
-    "googleSheetWebhookUrl": "https://script.google.com/macros/s/AKfycbxUMrBrGHbIOCrKC500hDljjGnrFe3Kxao3fbvgs2MJSQiQe3VNx9E5nHO-VhcsB9DTkA/exec"
-  }
+  "resetAt": 0
 }
