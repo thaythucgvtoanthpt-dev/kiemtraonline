@@ -53,37 +53,6 @@
     "proctoringMode": "strict"
   },
   {
-    "shortId": "czp4t",
-    "examId": "exam_mwqh5v3vbsfr",
-    "grade": "10",
-    "assignedClasses": [
-      "10B2TVK",
-      "10B3TVK"
-    ],
-    "assignedStudentCodes": [
-      "DIEP",
-      "PHONG",
-      "T1",
-      "T2",
-      "T3",
-      "T4"
-    ],
-    "openAt": "",
-    "closeAt": "",
-    "passcode": "",
-    "title": "TOAN10.CHUONG4.BAI1. Khái niệm Vecto",
-    "studentLink": "https://toanthaythuc.vercel.app/s/czp4t",
-    "directUrl": "/s/czp4t",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/czp4t.json",
-    "durationMinutes": 90,
-    "totalQuestions": 22,
-    "isPublished": true,
-    "createdAt": "2026-11-21T14:01:45.000Z",
-    "updatedAt": "2026-11-21T14:01:45.000Z",
-    "allowOpenLinkAccess": false,
-    "proctoringMode": "strict"
-  },
-  {
     "shortId": "1fttn",
     "examId": "exam_my8czl3vwe83",
     "grade": "12",
