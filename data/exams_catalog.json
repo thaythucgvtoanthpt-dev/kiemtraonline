@@ -111,27 +111,6 @@
     "proctoringMode": "strict"
   },
   {
-    "shortId": "17chq",
-    "examId": "exam_mwvgv6anv7sk",
-    "grade": "12",
-    "assignedClasses": [],
-    "assignedStudentCodes": [],
-    "openAt": "",
-    "closeAt": "",
-    "passcode": "",
-    "title": "TOAN12.CHUONG2.BAI2. Hệ tọa độ không gian",
-    "studentLink": "https://toanthaythuc.vercel.app/s/17chq",
-    "directUrl": "/s/17chq",
-    "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/17chq.json",
-    "durationMinutes": 90,
-    "totalQuestions": 22,
-    "isPublished": true,
-    "createdAt": "2026-11-25T01:51:25.000Z",
-    "updatedAt": "2026-11-25T02:05:41.999Z",
-    "allowOpenLinkAccess": false,
-    "proctoringMode": "strict"
-  },
-  {
     "shortId": "1fttn",
     "examId": "exam_my8czl3vwe83",
     "grade": "12",
