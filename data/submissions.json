@@ -1,6 +1,391 @@
 [
   {
     "studentInfo": {
+      "studentId": "12B2TVK03",
+      "fullName": "Trần Thị Hoài Anh",
+      "className": "12B2TVK",
+      "schoolName": "THPT Trần Văn Kỷ"
+    },
+    "examId": "1fttn",
+    "examTitle": "ÔN KIÊM TRA CKI - ĐỀ SỐ 0001",
+    "startedAt": "2026-12-31T09:30:09.573Z",
+    "submittedAt": "2026-12-31T09:41:51.519Z",
+    "durationSeconds": 698,
+    "totalScore": 8,
+    "maxScore": 10,
+    "percentage": 80,
+    "part1Score": 3,
+    "part1Max": 3,
+    "part2Score": 3,
+    "part2Max": 4,
+    "part3Score": 2,
+    "part3Max": 3,
+    "part1Details": [
+      {
+        "questionId": "p1_q1_my8czkzs_0",
+        "number": 1,
+        "prompt": "Hàm số  $y=f(x)$  có bảng biến thiên như sau</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Hàm số  $y=f(x)$  đồng biến trên khoảng nào dưới đây?</p>",
+        "selectedAnswer": "D",
+        "correctAnswer": "D",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Từ bảng biến thiên ta có  ${f}^{'}(x)>0$  trên khoảng  $(0;2)$  do đó hàm số  $y=f(x)$  đồng biến trên  $(0;2)$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q2_my8czkzw_1",
+        "number": 2,
+        "prompt": "Cho hàm số  $y=f(x)$  có bảng biến thiên như sau:</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Trên khoảng  $(0;+\\infty)$ , giá trị lớn nhất của hàm số đã cho bằng</p>",
+        "selectedAnswer": "B",
+        "correctAnswer": "B",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Bảng biến thiên của hàm số đã cho trên khoảng  $(0;+\\infty)$ :</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Dựa vào bảng biến thiên, giá trị lớn nhất của hàm số trên khoảng  $(0;+\\infty)$ là  $3$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q3_my8czl0y_2",
+        "number": 3,
+        "prompt": "Xét hàm số  $y=f(x)$  có bảng biến thiên như sau:</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Mệnh đề nào dưới đây đúng?</p>",
+        "selectedAnswer": "C",
+        "correctAnswer": "C",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Từ bảng biến thiên, ta có:</p>\n<p> $\\lim_{x\\to +\\infty}y=2$  và  $\\lim_{x\\to -\\infty}y=2\\Rightarrow$ Tiệm cận ngang của đồ thị hàm số là đường thẳng  $y=2$ .</p>\n<p> $\\lim_{x\\to {1}^{+}}y=+\\infty$ và  $\\lim_{x\\to {1}^{-}}y=-\\infty \\Rightarrow$ Tiệm cận đứng của đồ thị hàm số là đường thẳng  $x=1$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q4_my8czl1e_3",
+        "number": 4,
+        "prompt": "Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình sau.</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>",
+        "selectedAnswer": "C",
+        "correctAnswer": "C",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Quan sát đồ thị hàm số ta thấy đồ thị dạng bậc nhất trên bậc nhất, do đó loại B, D</p>\n<p>Quan sát đồ thị hàm số ta thấy với  $x=0$  thì  $y<0$ , do đó chọn C</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q5_my8czl1g_4",
+        "number": 5,
+        "prompt": "Cho hình chóp  $S.ABCD$  có đáy là hình bình hành tâm  $O$ . Tính tổng  $\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}+\\overrightarrow{SD}$ ?</p>",
+        "selectedAnswer": "A",
+        "correctAnswer": "A",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Ta có  $\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}+\\overrightarrow{SD}=(\\overrightarrow{SA}+\\overrightarrow{SC})+(\\overrightarrow{SB}+\\overrightarrow{SD})=2\\overrightarrow{SO}+2\\overrightarrow{SO}=4\\overrightarrow{SO}$ </p>\n<p>"
+      },
+      {
+        "questionId": "p1_q6_my8czl1h_5",
+        "number": 6,
+        "prompt": "Trong không gian  $Oxyz$ , cho  $\\overrightarrow{OM}=2\\vec{i}+5\\vec{j}-\\vec{k},\\overrightarrow{ON}=3\\vec{i}-2\\vec{j}$ . Tìm tọa độ của  $\\overrightarrow{MN}?$ </p>",
+        "selectedAnswer": "B",
+        "correctAnswer": "B",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Ta có  $\\overrightarrow{OM}=2\\vec{i}+5\\vec{j}-\\vec{k}\\Rightarrow M(2;5;-1)$  và  $\\overrightarrow{ON}=3\\vec{i}-2\\vec{j}\\Rightarrow N(3;-2;0)$ </p>\n<p><sub>Do đó </sub> $\\overrightarrow{MN}=(1;-7;1)$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q7_my8czl1i_6",
+        "number": 7,
+        "prompt": "Trong không gian  $Oxyz$ , cho hình hộp  $ABCD.A'B'C'D'$  có  $A(1;0;1),B(2;1;2),D(1;-1;1),C'(4;5;-5)$ . Tìm tọa độ tâm  $I$ của hình hộp?</p>",
+        "selectedAnswer": "D",
+        "correctAnswer": "D",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Gọi  $I$  là tâm của hình hộp.</p>\n<p>Khi đó  $I$  là trung điểm của  $AC'$ , suy ra  $I(\\frac{5}{2};\\frac{5}{2};-2)$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q8_my8czl1j_7",
+        "number": 8,
+        "prompt": "Trong không gian, cho tứ diện  $ABCD$ . Ta có  $\\overrightarrow{AB}+\\overrightarrow{CD}$  bằng</p>",
+        "selectedAnswer": "D",
+        "correctAnswer": "D",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Theo quy tắc ba điểm, ta có:  $\\overrightarrow{AB}=\\overrightarrow{AD}+\\overrightarrow{DB}$ .</p>\n<p>Do đó:  $\\overrightarrow{AB}+\\overrightarrow{CD}=\\overrightarrow{AD}+\\overrightarrow{DB}+\\overrightarrow{CD}$ .</p>\n<p> $=\\overrightarrow{AD}+(\\overrightarrow{DB}+\\overrightarrow{CD})$ .</p>\n<p> $=\\overrightarrow{AD}+(\\overrightarrow{CD}+\\overrightarrow{DB})=\\overrightarrow{AD}+\\overrightarrow{CB}$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q9_my8czl1m_8",
+        "number": 9,
+        "prompt": "Cho lập phương  $ABCD.{A}^{'}{B}^{'}{C}^{'}{D}^{'}$  (<i>Hình minh họa bên dưới</i>) có độ dài mỗi cạnh bằng  $1$ . Tính độ dài của vectơ  $\\overrightarrow{AC}+\\overrightarrow{{C}^{'}{D}^{'}}$ .</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>",
+        "selectedAnswer": "C",
+        "correctAnswer": "C",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Ta có:  ${A}^{'}{C}^{'}CA$  là hình chữ nhật nên  $\\overrightarrow{{A}^{'}{C}^{'}}=\\overrightarrow{AC}$ .</p>\n<p>Khi đó:  $\\overrightarrow{AC}+\\overrightarrow{{C}^{'}{D}^{'}}=\\overrightarrow{{A}^{'}{C}^{'}}+\\overrightarrow{{C}^{'}{D}^{'}}=\\overrightarrow{{A}^{'}{D}^{'}}$  nên  $|\\overrightarrow{AC}+\\overrightarrow{{C}^{'}{D}^{'}}|=|\\overrightarrow{{A}^{'}{D}^{'}}|={A}^{'}{D}^{'}=1$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q10_my8czl1o_9",
+        "number": 10,
+        "prompt": "Trong không gian với hệ trục tọa độ  $Oxyz$ , cho vecto  $\\vec{u}=(4;-2;-3)$  và điểm  $A(1;2;3)$ . Tọa độ điểm  $M$  thỏa mãn  $\\overrightarrow{AM}=\\vec{u}$ là:</p>",
+        "selectedAnswer": "B",
+        "correctAnswer": "B",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Gọi  $M(x;y;z)$ </p>\n<p>Khi đó  $\\overrightarrow{AM}=(x-1;y-2;z-3)$ .</p>\n<p> $\\overrightarrow{AM}=\\vec{u}\\Leftrightarrow \\{\\begin{aligned} &x-1=4 \\\\ &y-2=-2 \\\\ &z-3=-3 \\end{aligned})\\Leftrightarrow \\{\\begin{aligned} &x=5 \\\\ &y=0 \\\\ &z=0 \\end{aligned})$ . Vậy  $M(5;0;0)$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p1_q11_my8czl1r_10",
+        "number": 11,
+        "prompt": "Cô Minh Hiền rất thích nhảy hiện đại. Thời gian tập nhảy mỗi ngày trong thời gian gần đây của Cô Minh Hiền được thống kê lại ở bảng sau:</p>\n<table><tr><td><p>Thời gian (phút)</p>\n</td><td><p>$[20; 25)$</p>\n</td><td><p>$[25; 30)$</p>\n</td><td><p>$[30; 35)$</p>\n</td><td><p>$[35; 40)$</p>\n</td><td><p>$[40; 45)$</p>\n</td></tr>\n<tr><td><p>Số ngày</p>\n</td><td><p>6</p>\n</td><td><p>6</p>\n</td><td><p>4</p>\n</td><td><p>1</p>\n</td><td><p>1</p>\n</td></tr>\n</table>\n<p> </p>\n<p>Khoảng tứ phân vị của mẫu số liệu ghép nhóm là:</p>",
+        "selectedAnswer": "D",
+        "correctAnswer": "D",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Cỡ mẫu n = 6 + 6 + 4 + 1 + 1 = 18.</p>\n<p>Gọi  ${x}_{1};...;{x}_{18}$ là mẫu số liệu gốc về thời gian tập nhảy mỗi ngày của Cô Minh Hiền được xếp theo thứ tự không giảm.</p>\n<p>Ta có</p>\n<p> ${x}_{1};...;{x}_{6}\\in$  $[20; 25)$,</p>\n<p> ${x}_{7};...;{x}_{12}\\in$  $[25; 30)$,</p>\n<p> ${x}_{13};...;{x}_{16}\\in$  $[30; 35)$,</p>\n<p> ${x}_{17}\\in$  $[35; 40)$,</p>\n<p> ${x}_{18}\\in$  $[40; 45)$.</p>\n<p>Tứ phân vị thứ nhất của mẫu số liệu gốc là  ${x}_{5}\\in$  $[20; 25)$. Do đó, tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là:  ${Q}_{1}=20+\\frac{\\frac{18}{4}}{6}(25-20)=23,75$ .</p>\n<p>Tứ phân vị thứ ba của mẫu số liệu gốc là  ${x}_{14}\\in$  $[30; 35)$. Do đó, tứ phân vị thứ ba của mẫu số liệu ghép nhóm là:  ${Q}_{3}=30+\\frac{\\frac{3.18}{4}-(6+6)}{4}(35-30)=31,875$ </p>\n<p>Khoảng tứ phân vị của mẫu số liệu ghép nhóm là:  ${\\Delta}_{Q}={Q}_{3}-{Q}_{1}=31,875-23,75=8,125$ </p>\n<p>"
+      },
+      {
+        "questionId": "p1_q12_my8czl1s_11",
+        "number": 12,
+        "prompt": "Dũng là học sinh rất giỏi chơi rubik, bạn có thể giải nhiều loại khối rubik khác nhau. Trong một lần tập luyện giải khối rubik 3 \\times  3, bạn Dũng đã tự thống kê lại thời gian giải rubik trong 25 lần giải liên tiếp ở bảng sau:</p>\n<table><tr><td><p>Thời gian giải rubik (giây)</p>\n</td><td><p>$[8; 10)$</p>\n</td><td><p>$[10; 12)$</p>\n</td><td><p>$[12; 14)$</p>\n</td><td><p>$[14; 16)$</p>\n</td><td><p>$[16; 18)$</p>\n</td></tr>\n<tr><td><p>Số lần</p>\n</td><td><p>4</p>\n</td><td><p>6</p>\n</td><td><p>8</p>\n</td><td><p>4</p>\n</td><td><p>3</p>\n</td></tr>\n</table>\n<p> Độ lệch chuẩn của mẫu số liệu ghép nhóm có giá trị gần nhất với giá trị nào dưới đây?</p>",
+        "selectedAnswer": "C",
+        "correctAnswer": "C",
+        "isCorrect": true,
+        "score": 0.25,
+        "maxScore": 0.25,
+        "explanation": "<p>Ta có bảng sau:</p>\n<table><tr><td><p>Thời gian giải rubik (giây)</p>\n</td><td><p>$[8; 10)$</p>\n</td><td><p>$[10; 12)$</p>\n</td><td><p>$[12; 14)$</p>\n</td><td><p>$[14; 16)$</p>\n</td><td><p>$[16; 18)$</p>\n</td></tr>\n<tr><td><p>Giá trị đại điện</p>\n</td><td><p>9</p>\n</td><td><p>11</p>\n</td><td><p>13</p>\n</td><td><p>15</p>\n</td><td><p>17</p>\n</td></tr>\n<tr><td><p>Số lần</p>\n</td><td><p>4</p>\n</td><td><p>6</p>\n</td><td><p>8</p>\n</td><td><p>4</p>\n</td><td><p>3</p>\n</td></tr>\n</table>\n<p>Số trung bình của mẫu số liệu ghép nhóm là:</p>\n<p> $\\overline{x}=\\frac{4.9+6.11+8.13+4.15+3.17}{25}=12,68$ </p>\n<p>Phương sai của mẫu số liệu ghép nhóm là:</p>\n<p> ${S}^{2}=\\frac{1}{25}[4.{9}^{2}+6.1{1}^{2}+8.1{3}^{2}+4.1{5}^{2}+3.1{7}^{2}]-{(12,68)}^{2}=5,9776$ </p>\n<p>Độ lệch chuẩn của mẫu số liệu ghép nhóm là:  $S=\\sqrt{{S}^{2}}=\\sqrt{5,9776}\\approx 2,44$"
+      }
+    ],
+    "part2Details": [
+      {
+        "questionId": "p2_q1_my8czl1w_0",
+        "number": 13,
+        "prompt": "Cho hàm số  $y=\\frac{x-1}{x+1}$  có đồ thị  $(C)$ .</p>",
+        "items": [
+          {
+            "key": "a",
+            "text": "Đạo hàm hàm số là  $y'=\\frac{2}{{(x+1)}^{2}}$",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "b",
+            "text": "Tiệm cận ngang của đồ thị hàm số là  $y=1$",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "c",
+            "text": "Tâm đối xứng của đồ thị hàm số là  $(1;-1)$",
+            "selectedAnswer": false,
+            "correctAnswer": false,
+            "isCorrect": true
+          },
+          {
+            "key": "d",
+            "text": "$\\forall M\\in (C)$  tích khoảng cách từ  $M$  đến các đường tiệm cận bằng 3",
+            "selectedAnswer": false,
+            "correctAnswer": false,
+            "isCorrect": true
+          }
+        ],
+        "correctItemCount": 4,
+        "score": 1,
+        "maxScore": 1,
+        "explanation": "<p><b>a) (Đúng) </b>Đạo hàm hàm số là  $y'=\\frac{2}{{(x+1)}^{2}}$ .</p>\n<p><b>b) (Đúng)</b> Tiệm cận ngang:  $y=1$ .</p>\n<p><b>c) (Sai)</b> Tâm đối xứng của đồ thị hàm số  $(-1;1)$ </p>\n<p><b>d) (Sai)</b> Gọi  $M({x}_{0};{y}_{0})\\in (C)\\Rightarrow M({x}_{0};1-\\frac{2}{{x}_{0}+1})$  </p>\n<p>Khoảng cách từ  $M$  đến tiệm cận đứng:  ${d}_{1}=|{x}_{0}+1|$ . </p>\n<p>Khoảng cách từ  $M$  đến tiệm cận ngang:  ${d}_{2}=|{y}_{0}-1|=|1-\\frac{2}{{x}_{0}+1}-1|=\\frac{2}{|{x}_{0}+1|}$ . </p>\n<p>Vậy  ${d}_{1}.{d}_{2}=2$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p2_q2_my8czl1z_1",
+        "number": 14,
+        "prompt": "Cho hàm số  $y=\\frac{m{x}^{2}+(3{m}^{2}-2)x-2}{x+3m}$  có đồ thị là  $(C)$  với  $m$  là tham số</p>",
+        "items": [
+          {
+            "key": "a",
+            "text": "Khi  $m=1$ , đồ thị hàm số có đường tiệm cận đứng là  $x=-3$",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "b",
+            "text": "Khi  $m=1$  thì đường tiệm cận xiên của đồ thị hàm số có phương trình  $y=x-2$",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "c",
+            "text": "Đồ thị hàm số có hai đường tiệm cận khi  $m\\ne -3$",
+            "selectedAnswer": false,
+            "correctAnswer": false,
+            "isCorrect": true
+          },
+          {
+            "key": "d",
+            "text": "Gọi  $S$  là tập các giá trị của tham số  $m$  để đồ thị  $(C)$  có đường tiệm cận xiên cắt các trục toạ độ tại hai điểm  $A$  và  $B$  sao cho tam giác  $OAB$  có diện tích bằng  $4$ . Khi đó tổng bình phương các phần tử của tập  $S$  bằng  $4$",
+            "selectedAnswer": false,
+            "correctAnswer": true,
+            "isCorrect": false
+          }
+        ],
+        "correctItemCount": 3,
+        "score": 0.5,
+        "maxScore": 1,
+        "explanation": "<p><b>a)</b> <b>Đúng</b></p>\n<p>Khi  $m=1$ , đồ thị hàm số  $y=\\frac{{x}^{2}+x-2}{x+3}$  có đường tiệm cận đứng là  $x=-3$ .</p>\n<p><b>b)</b> <b>Đúng</b></p>\n<p>Khi  $m=1$ ,  $y=x-2+\\frac{4}{x+3}$  thì đường tiệm cận xiên của đồ thị hàm số là  $y=x-2$ </p>\n<p><b>c)</b> <b>Sai</b></p>\n<p>Ta có:  $y=mx-2+\\frac{6m-2}{x+3m}$ </p>\n<p>Đồ thị hàm số có hai đường tiệm cận khi và chỉ khi  $6m-2\\ne 0\\Leftrightarrow m\\ne \\frac{1}{3}$ </p>\n<p>Khi đó phương trình hai đường tiệm cận là:  ${\\Delta}_{1}:x=-3m$  và  ${\\Delta}_{2}:y=mx-2$ </p>\n<p><b>d)</b> <b>Đúng</b></p>\n<p>Hàm số có tiệm cận xiên khi  $m\\ne 0$  và  $m\\ne \\frac{1}{3}$ . Khi đó  $A(0;-2);B(\\frac{2}{m};0)$ </p>\n<p>Ta có diện tích tam giác  $OAB=\\frac{1}{2}.OA.OB=4\\Leftrightarrow \\frac{1}{2}.|-2|.|\\frac{2}{m}|=4\\Leftrightarrow m=\\pm 2$  nên tổng bình phương các phần tử của tập  $S$  bằng  $4$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p2_q3_my8czl21_2",
+        "number": 15,
+        "prompt": "Trong không gian  $Oxyz$ , cho tam giác  $ABC$  có  $A(1;-1;0)$ ,  $B(-2;5;3)$ ,  $C(3;4;9)$ .</p>",
+        "items": [
+          {
+            "key": "a",
+            "text": "Toạ độ trọng tâm  $G$  của tam giác  $ABC$  là  $G(\\frac{2}{3};\\frac{4}{3};4)$",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "b",
+            "text": "Tọa độ vectơ  $\\overrightarrow{AB}=(3;-6;-3)$",
+            "selectedAnswer": false,
+            "correctAnswer": false,
+            "isCorrect": true
+          },
+          {
+            "key": "c",
+            "text": "Với điểm  $D(6;-2;6)$ thì tứ giác  $ABCD$  là hình bình hành",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "d",
+            "text": "Với điểm  $M(a;b;c)$  thuộc đoạn  $AB$  sao cho  $MA=2MB$ . Khi đó  $a+b+c=6$",
+            "selectedAnswer": false,
+            "correctAnswer": false,
+            "isCorrect": true
+          }
+        ],
+        "correctItemCount": 4,
+        "score": 1,
+        "maxScore": 1,
+        "explanation": "<p>a) <b>Đúng </b></p>\n<p>Toạ độ trọng tâm  $G$  của tam giác  $ABC$  là  $G(\\frac{2}{3};\\frac{4}{3};4)$ .</p>\n<p>b) <b>Sai</b></p>\n<p>Tọa độ vectơ  $\\overrightarrow{AB}=(-3;6;3)$ .</p>\n<p>c) <b>Đúng</b></p>\n<p>Tứ giác  $ABCD$  là hình bình hành khi  $D(6;-2;6)$ </p>\n<p>d) <b>Sai</b></p>\n<p>Điểm  $M$  thuộc đoạn  $AB$  sao cho  $MA=2MB$ .</p>\n<p>Khi đó  $\\overrightarrow{AM}=\\frac{2}{3}\\overrightarrow{AB}=(-2;4;2)$ . Điểm $A(1;-1;0)$  nên  $M(-1;3;2)$ .</p>\n<p>Vậy  $a+b+c=4$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p2_q4_my8czl24_3",
+        "number": 16,
+        "prompt": "Cô Phương thống kê lại số giờ chơi thể thao trong 1 tuần của học sinh lớp  $10C$  ở bảng sau:</p>\n<table><tr><td><p>Số giờ</p>\n</td><td><p> $(0;3)$ </p>\n</td><td><p> $(3;6)$ </p>\n</td><td><p> $(6;9)$ </p>\n</td><td><p> $(9;12)$ </p>\n</td></tr>\n<tr><td><p>Số học sinh</p>\n</td><td><p>3</p>\n</td><td><p>10</p>\n</td><td><p>14</p>\n</td><td><p>23</p>\n</td></tr>\n</table>",
+        "items": [
+          {
+            "key": "a",
+            "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên là 12 (giờ)",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "b",
+            "text": "Tứ phân vị thứ nhất của mẫu số liệu gốc thuộc  $(3;6)$",
+            "selectedAnswer": true,
+            "correctAnswer": true,
+            "isCorrect": true
+          },
+          {
+            "key": "c",
+            "text": "Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là  $\\frac{681}{460}$",
+            "selectedAnswer": false,
+            "correctAnswer": false,
+            "isCorrect": true
+          },
+          {
+            "key": "d",
+            "text": "hương của mẫu số liệu ghép nhóm trên là  $7,9236$",
+            "selectedAnswer": true,
+            "correctAnswer": false,
+            "isCorrect": false
+          }
+        ],
+        "correctItemCount": 3,
+        "score": 0.5,
+        "maxScore": 1,
+        "explanation": "<p><b>a)</b> Đúng.</p>\n<p>Khoảng biến thiên của mẫu số liệu ghép nhóm trên là  $12-0=12$  (giờ).</p>\n<p><b>b)</b> Đúng.</p>\n<p>Cỡ mẫu  $n=50$ <sub>.</sub></p>\n<p>Gọi  ${x}_{1};{x}_{2};{x}_{3};...;{x}_{50}$ là mẫu số liệu gốc gồm thời gian chơi thể thao trong 1 tuần của học sinh lớp  $10C$ <sub>được xếp theo thứ tự không giảm.</sub></p>\n<p>Ta có  ${x}_{1};{x}_{2};{x}_{3}\\in (0;3)$ ;  ${x}_{4};...;{x}_{13}\\in (3;6)$ ;  ${x}_{14};...;{x}_{27}\\in (6;9)$ ;  ${x}_{28};...;{x}_{50}\\in (9;12)$ .</p>\n<p>Tứ phân vị thứ nhất của mẫu số liệu gốc là  ${x}_{13}\\in (3;6)$ . </p>\n<p><b>c)</b> Sai.</p>\n<p>Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là  ${Q}_{1}=3+\\frac{\\frac{50}{4}-3}{10}.(6-3)=\\frac{117}{20}$ .</p>\n<p>Tứ phân vị thứ ba của mẫu số liệu gốc là  ${x}_{38}\\in (9;12)$ . Do đó tứ phân vị thứ ba của mẫu số liệu ghép nhóm là  ${Q}_{3}=9+\\frac{\\frac{3.50}{4}-(3+10+14)}{23}.(12-9)=\\frac{477}{46}$ .</p>\n<p>Vậy khoảng tứ phân vị của mẫu số liệu ghép nhóm là  ${\\Delta}_{Q}={Q}_{3}-{Q}_{1}=\\frac{477}{46}-\\frac{117}{20}=\\frac{2079}{460}$ .</p>\n<p><b>d)</b> Đúng.</p>\n<p>Ta có bảng thống kê số giờ chơi thể thao trong 1 tuần của học sinh lớp  $10C$  theo giá trị đại diện:</p>\n<table><tr><td><p>Số giờ</p>\n</td><td><p> $1,5$ </p>\n</td><td><p> $4,5$ </p>\n</td><td><p> $7,5$ </p>\n</td><td><p> $10,5$ </p>\n</td></tr>\n<tr><td><p>Số học sinh</p>\n</td><td><p>3</p>\n</td><td><p>10</p>\n</td><td><p>14</p>\n</td><td><p>23</p>\n</td></tr>\n</table>\n<p>Số trung bình của mẫu số liệu ghép nhóm là  $\\overline{x}=\\frac{3.1,5+10.4,5+14.7,5+23.10,5}{50}=7,92$ .</p>\n<p>Phương sai của mẫu số liệu ghép nhóm trên là</p>\n<p>  ${S}^{2}=\\frac{3.1,{5}^{2}+10.4,{5}^{2}+14.7,{5}^{2}+23.10,{5}^{2}}{50}-7,9{2}^{2}=7,9236$ ."
+      }
+    ],
+    "part3Details": [
+      {
+        "questionId": "p3_q1_my8czl2a_0",
+        "number": 17,
+        "prompt": "Cho hàm số  $y={x}^{3}-3{x}^{2}+5$  có đồ thị  $(C)$ . Tính độ dài đoạn thẳng nối hai điểm cực trị của đồ thị  $(C)$ . (<i>Làm tròn đến hàm phần trăm</i>)</p>",
+        "studentAnswer": "4,47",
+        "correctAnswer": "4,47",
+        "isCorrect": true,
+        "score": 0.5,
+        "maxScore": 0.5,
+        "explanation": "<p><b>Đáp án: 4,47</b></p>\n<p>Ta có:  ${y}^{'}=3{x}^{2}-6x$ . Cho  ${y}^{'}=0\\Leftrightarrow [\\begin{aligned} &x=0\\Rightarrow y(0)=5 \\\\ &x=2\\Rightarrow y(2)=1 \\end{aligned})$ </p>\n<p>Đồ thị hàm số có hai điểm cực trị là  $A(0;5)$ ,  $B(2;1)$ </p>\n<p>Độ dài đoạn thẳng nối hai điểm cực trị bằng  $AB=\\sqrt{{(2-0)}^{2}+{(1-5)}^{2}}=2\\sqrt{5}$ .</p>\n<p>"
+      },
+      {
+        "questionId": "p3_q2_my8czl2d_1",
+        "number": 18,
+        "prompt": "Thời gian chờ khám bệnh của các bệnh nhân tại phòng khám <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAMABoAEECQAAAAB1XgEACQAAAzEBAAACAI4AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAKgAcABCwAAACYGDwAMAE1hdGhUeXBlAAAgABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+AAQAAZgEAAAUAAAAJAgAAAAIFAAAAFAJgAVgAHAAAAPsCgP4AAAAAAACQAQEAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAAkAAAAyCgAAAAABAAAAWHkAA44AAAAmBg8AEgFBcHBzTUZDQwEA6wAAAOsAAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmF1RlWCBJbnB1dCBMYW5ndWFnZQB7WH0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAINYAAAACgAAACYGDwAKAP////8BAAAAAAAcAAAA+wIQAAcAAAAAALwCAAAAAAECAiJTeXN0ZW0AAJgAigUAAAoAoRBmZqEQZmaYAIoFsNUPAwQAAAAtAQEABAAAAPABAAADAAAAAAA=\" /> được cho trong bảng sau:</p>\n<table><tr><td><p>Thời gian (phút)</p>\n</td><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAGADAAIBCQAAAABwXwEACQAAA0QBAAACAJsAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAmADCwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///8gAwAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAA8AAAAyCgAAAAAFAAAAWzA7NSmEhAC0AIoAugAAA5sAAAAmBg8ALAFBcHBzTUZDQwEABQEAAAUBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmHVRlWCBJbnB1dCBMYW5ndWFnZQB7WzAgOyA1KX0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAIJbAAIAiDAAAgCCOwACAIg1AAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgAWEWZLFhFmS5gAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /></p>\n</td><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAAAEAAICCQAAAAATWAEACQAAA0gBAAACAJ4AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAgAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b////AAwAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABAAAAAyCgAAAAAGAAAAWzU7MTApfgCuAGwAwADAAAADngAAACYGDwAyAUFwcHNNRkNDAQALAQAACwEAAERlc2lnbiBTY2llbmNlLCBJbmMuAAUBAAcERFNNVDcAAWYeVGVYIElucHV0IExhbmd1YWdlAHtbNSA7IDEwKX0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAIJbAAIAiDUAAgCCOwACAIgxAAIAiDAAAgCCKQAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtAACYAIoFAAAKAPAWZs/wFmbPmACKBbDVDwMEAAAALQEBAAQAAADwAQAAAwAAAAAA\" /></p>\n</td><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAKAEAAIBCQAAAACwWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAqAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///9gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzEwOzE1Kf9gAMAAtABsAMAAugAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzEwIDsgMTUpfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMQACAIgwAAIAgjsAAgCIMQACAIg1AAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgAWEWabFhFmm5gAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /></p>\n</td><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAMAEAAIBCQAAAADQWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAsAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+ABAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzE1OzIwKQBgAMAArgCWAMAAwAAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzE1IDsgMjApfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMQACAIg1AAIAgjsAAgCIMgACAIgwAAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgAWEWa2FhFmtpgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /></p>\n<tr><td><p>Số bệnh nhân</p>\n</td><td><p>3</p>\n</td><td><p>12</p>\n</td><td><p>15</p>\n</td><td><p>8</p>\n<p>Tìm khoảng tứ phân vị của mẫu số liệu ghép nhóm này. (<i>Làm tròn đến hàng phần trăm</i>)</p>",
+        "studentAnswer": "6,79",
+        "correctAnswer": "6,79",
+        "isCorrect": true,
+        "score": 0.5,
+        "maxScore": 0.5,
+        "explanation": "<p><b>Đáp án: 6,79</b></p>\n<p> Cỡ mẫu là <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAKANwAEBCQAAAABwUgEACQAAA88BAAACALgAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALAAaANCwAAACYGDwAMAE1hdGhUeXBlAAAwABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///9gDQAAhgEAAAUAAAAJAgAAAAIFAAAAFAJgAXQCHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABMAAAAyCgAAAAAIAAAAMzEyMTU4MzjgAcAA7AHAAP4BLgLAAAADBQAAABQCYAE6ABwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////0MsPA1wfMXVAAAAABAAAAC0BAQAEAAAA8AEAAAkAAAAyCgAAAAABAAAAbgAAAwUAAAAUAmABVAEcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wALQAACgAYzoQG/v///9DLDwNcHzF1QAAAAAQAAAAtAQAABAAAAPABAQAPAAAAMgoAAAAABQAAAD0rKys9ABACrAKmAhYCAAO4AAAAJgYPAGUBQXBwc01GQ0MBAD4BAAA+AQAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZiRUZVggSW5wdXQgTGFuZ3VhZ2UAe249MysxMisxNSs4PTM4fQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAg24AAgSGPQA9AgCIMwACBIYrACsCAIgxAAIAiDIAAgSGKwArAgCIMQACAIg1AAIEhisAKwIAiDgAAgSGPQA9AgCIMwACAIg4AAAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtALSYAIoFAAAKAJgXZrSYF2a0mACKBbDVDwMEAAAALQEBAAQAAADwAQAAAwAAAAAA\" />. Gọi <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAMAFQAIBCQAAAACQWQEACQAAA/sBAAACAL0AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAsAFCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b///+ABQAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAdoAHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAAwAAAAyCgAAAAADAAAAMTM4QrgDcADAAQUAAAAUAoABXgEcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///9DLDwNcHzF1QAAAAAQAAAAtAQEABAAAAPABAAAKAAAAMgoAAAAAAgAAACws8gEAAwUAAAAUAoABTAAcAAAA+wKA/gAAAAAAAJABAQAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///9DLDwNcHzF1QAAAAAQAAAAtAQAABAAAAPABAQAKAAAAMgoAAAAAAgAAAHh4pgMAAwUAAAAUAoABygEcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wALwAACgA4zoQG/v///9DLDwNcHzF1QAAAAAQAAAAtAQEABAAAAPABAAAJAAAAMgoAAAAAAQAAALwsAAO9AAAAJgYPAG8BQXBwc01GQ0MBAEgBAABIAQAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZilUZVggSW5wdXQgTGFuZ3VhZ2UAe3hfMSwgXGxkb3RzLCB4X3szOH19ABNXaW5BbGxCYXNpY0NvZGVQYWdlcwARBVRpbWVzIE5ldyBSb21hbgARA1N5bWJvbAARBUNvdXJpZXIgTmV3ABEETVQgRXh0cmEAEgAIIS8n8l8hjyEvR19BUPIfHkFQ9BUPQQD0RfQl9I9CX0EA9BAPQ19BAPIfIKXyCiX0jyH0EA9BAPQPSPQX9I9BAPIaX0RfRfRfRfRfQQ8MAQABAAECAgICAAIAAQEBAAMAAQAEAAAKAQAQAAAAAAAAAA8BAgCDeAAPAAMAGwAACwEADwECAIgxAAAPAAEBAAoPAQIAgiwAAgSGJiC8AgCCLAACAIN4AA8AAwAbAAALAQAPAQIAiDMAAgCIOAAADwABAQAAAIIKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQDNmACKBQAACgARFmbNERZmzZgAigWw1Q8DBAAAAC0BAAAEAAAA8AEBAAMAAAAAAA==\" /> là thời gian chờ khám bệnh của 38 bệnh nhân này và giả sử rằng dãy số liệu gốc này đã được sắp xếp theo thứ tự không giảm. Tứ phân vị thứ nhất của mẫu số liệu gốc là <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAAACQAIBCQAAAABQXgEACQAAA3UBAAACAJ8AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAgACCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b////AAQAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAdoAHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAAoAAAAyCgAAAAACAAAAMTBwAMABBQAAABQCgAFMABwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////0MsPA1wfMXVAAAAABAAAAC0BAQAEAAAA8AEAAAkAAAAyCgAAAAABAAAAeAAAA58AAAAmBg8AMwFBcHBzTUZDQwEADAEAAAwBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmHFRlWCBJbnB1dCBMYW5ndWFnZQB7eF97MTB9fQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAg3gADwADABsAAAsBAA8BAgCIMQACAIgwAAAPAAEBAAAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtALaYAIoFAAAKAMIWZrbCFma2mACKBbDVDwMEAAAALQEAAAQAAADwAQEAAwAAAAAA\" /> nên nhóm chứa tứ phân vị thứ nhất là nhóm <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAAAEAAICCQAAAAATWAEACQAAA0gBAAACAJ4AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAgAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b////AAwAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABAAAAAyCgAAAAAGAAAAWzU7MTApfgCuAGwAwADAAAADngAAACYGDwAyAUFwcHNNRkNDAQALAQAACwEAAERlc2lnbiBTY2llbmNlLCBJbmMuAAUBAAcERFNNVDcAAWYeVGVYIElucHV0IExhbmd1YWdlAHtbNSA7IDEwKX0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAIJbAAIAiDUAAgCCOwACAIgxAAIAiDAAAgCCKQAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtAACYAIoFAAAKAJsVZnKbFWZymACKBbDVDwMEAAAALQEBAAQAAADwAQAAAwAAAAAA\" /> và ta có:</p>\n<p> ${Q}_{1}=5+[\\frac{\\frac{38}{4}-3}{12}].5\\approx 7,71.$ </p>\n<p>Tứ phân vị thứ ba của mẫu số liệu gốc là <img src=\"data:image/x-wmf;base64,183GmgAAAAAAACACQAIBCQAAAABwXgEACQAAA3UBAAACAJ8AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAiACCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b////gAQAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAfMAHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAAoAAAAyCgAAAAACAAAAMjlwAMABBQAAABQCgAFMABwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////0MsPA1wfMXVAAAAABAAAAC0BAQAEAAAA8AEAAAkAAAAyCgAAAAABAAAAeDkAA58AAAAmBg8AMwFBcHBzTUZDQwEADAEAAAwBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmHFRlWCBJbnB1dCBMYW5ndWFnZQB7eF97Mjl9fQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAg3gADwADABsAAAsBAA8BAgCIMgACAIg5AAAPAAEBAAAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtABeYAIoFAAAKANoWZhfaFmYXmACKBbDVDwMEAAAALQEAAAQAAADwAQEAAwAAAAAA\" /> nên nhóm chứa tứ phân vị thứ ba là nhóm <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAKAEAAIBCQAAAACwWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAqAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///9gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzEwOzE1KQBgAMAAtABsAMAAugAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzEwIDsgMTUpfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMQACAIgwAAIAgjsAAgCIMQACAIg1AAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgDrFmZU6xZmVJgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /> và ta có:  ${Q}_{3}=10+[\\frac{\\frac{3\\cdot 38}{4}-15}{15}].5=14,5.$ </p>\n<p>Vậy khoảng tứ phân vị của mẫu số liệu ghép nhóm là: <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAEAUYAIACQAAAAAxSAEACQAAA38CAAACAPsAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJgAkAUCwAAACYGDwAMAE1hdGhUeXBlAABwABIAAAAmBg8AGgD/////AAAQAAAAwP///6b///8AFAAABgIAAAUAAAAJAgAAAAIFAAAAFALjAXoEHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAAoAAAAyCgAAAAACAAAAMzHHAsABBQAAABQCgAEhCRwAAAD7AoD+AAAAAAAAkAEAAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////0MsPA1wfMXVAAAAABAAAAC0BAQAEAAAA8AEAABkAAAAyCgAAAAAMAAAAMTQsNTcsNzE2LDc5wAC6AIQABALAAIoAwAAcAroAigDAAAADBQAAABQC4wEyARwAAAD7AiD/AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////0MsPA1wfMXVAAAAABAAAAC0BAAAEAAAA8AEBAAkAAAAyCgAAAAABAAAAUQDAAQUAAAAUAoABeQMcAAAA+wKA/gAAAAAAAJABAQAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///9DLDwNcHzF1QAAAAAQAAAAtAQEABAAAAPABAAAKAAAAMgoAAAAAAgAAAFFR2QIAAwUAAAAUAoABOgAcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wAlwAACgA4zYQG/v///9DLDwNcHzF1QAAAAAQAAAAtAQAABAAAAPABAQAQAAAAMgoAAAAABgAAAEQ9LbstPR8C8QLVAvYDDgQAA/sAAAAmBg8A6wFBcHBzTUZDQwEAxAEAAMQBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmPVRlWCBJbnB1dCBMYW5ndWFnZQB7XERlbHRhX1E9UV8zLVFfMSBcYXBwcm94IDE0LDUtNyw3MT02LDc5fQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIEhZQDRA8AAwAbAAALAQAPAQIAg1EAAA8AAQEACg8BAgSGPQA9AgCDUQAPAAMAGwAACwEADwECAIgzAAAPAAEBAAoPAQIEhhIiLQIAg1EADwADABsAAAsBAA8BAgCIMQAADwABAQAKDwECBIZIIrsCAIgxAAIAiDQAAgCCLAACAIg1AAIEhhIiLQIAiDcAAgCCLAACAIg3AAIAiDEAAgSGPQA9AgCINgACAIIsAAIAiDcAAgCIOQAAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQB8mACKBQAACgBWF2Z8VhdmfJgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" />.</p>\n<p>"
+      },
+      {
+        "questionId": "p3_q3_my8czl2f_2",
+        "number": 19,
+        "prompt": "Hãy tính độ lệch chuẩn của mẫu số liệu ghép nhóm (kết quả được làm tròn đến hàng phần trăm) </p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>",
+        "studentAnswer": "4,26",
+        "correctAnswer": "4,26",
+        "isCorrect": true,
+        "score": 0.5,
+        "maxScore": 0.5,
+        "explanation": "<p><b>Đáp án: 4,26</b></p>\n<p>Cỡ mẫu: <img src=\"data:image/x-wmf;base64,183GmgAAAAAAACAEwAEBCQAAAADwWwEACQAAA6ABAAACAJgAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALAASAECwAAACYGDwAMAE1hdGhUeXBlAAAwABIAAAAmBg8AGgD/////AAAQAAAAwP///8b////gAwAAhgEAAAUAAAAJAgAAAAIFAAAAFAJgAYACHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAAAoAAAAyCgAAAAACAAAAMjHAAAADBQAAABQCYAE6ABwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AEAAAkAAAAyCgAAAAABAAAAbgAAAwUAAAAUAmABVAEcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wAFwAACgCoZi0I/v///2jLjwCMH+x2QAAAAAQAAAAtAQAABAAAAPABAQAJAAAAMgoAAAAAAQAAAD0AAAOYAAAAJgYPACUBQXBwc01GQ0MBAP4AAAD+AAAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZhpUZVggSW5wdXQgTGFuZ3VhZ2UAe249MjF9ABNXaW5BbGxCYXNpY0NvZGVQYWdlcwARBVRpbWVzIE5ldyBSb21hbgARA1N5bWJvbAARBUNvdXJpZXIgTmV3ABEETVQgRXh0cmEAEgAIIS8n8l8hjyEvR19BUPIfHkFQ9BUPQQD0RfQl9I9CX0EA9BAPQ19BAPIfIKXyCiX0jyH0EA9BAPQPSPQX9I9BAPIaX0RfRfRfRfRfQQ8MAQABAAECAgICAAIAAQEBAAMAAQAEAAAKAQAQAAAAAAAAAA8BAgCDbgACBIY9AD0CAIgyAAIAiDEAAAAACgAAACYGDwAKAP////8BAAAAAAAcAAAA+wIQAAcAAAAAALwCAAAAAAECAiJTeXN0ZW0AT3EFigAAAAoAJBFmTyQRZk9xBYoASNWPAAQAAAAtAQEABAAAAPABAAADAAAAAAA=\" />. Giá trị trung bình của mẫu số liệu mới:</p>\n<p><img src=\"data:image/x-wmf;base64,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\" /></p>\n<p>Phương sai của mẫu số liệu mới:  ${S}^{2}=\\frac{1}{n}[{n}_{1}{({c}_{1}-\\bar{x})}^{2}+{n}_{2}{({c}_{2}-\\bar{x})}^{2}+…+{n}_{k}{({c}_{k}-\\bar{x})}^{2}]$ </p>\n<p> $=\\frac{1}{21}[3{(162-\\frac{3550}{21})}^{2}+5{(166-\\frac{3550}{21})}^{2}+…+1{(178-\\frac{3550}{21})}^{2}]=\\frac{8000}{441}$ </p>\n<p>Độ lệch chuẩn của mẫu số liệu mới:  $\\sigma =\\sqrt{{S}^{2}}=\\sqrt{\\frac{8000}{441}}=\\frac{40\\sqrt{5}}{21}\\approx 4,26$ </p>\n<p>"
+      },
+      {
+        "questionId": "p3_q4_my8czl2p_3",
+        "number": 20,
+        "prompt": "Doanh số bán hệ thống âm thanh  $X$  trong một khoảng thời gian dự kiến sẽ tuân theo đường cong logistic  $R=R(x)=\\frac{5000}{1+5{e}^{-x}}$ ,  $x\\ge 0$ , trong đó thời gian  $x$  được tính bằng năm. Hỏi tốc độ bán hàng đạt tối đa vào thời điểm năm thứ mấy.</p>",
+        "studentAnswer": "1,61",
+        "correctAnswer": "2",
+        "isCorrect": false,
+        "score": 0,
+        "maxScore": 0.5,
+        "explanation": "<p><b>Đáp án: 2</b></p>\n<p>Hàm biểu thị tốc độ bán hàng là  ${R}^{'}(x)=\\frac{25000{e}^{-x}}{{(1+5{e}^{-x})}^{2}}$ ,  $x\\ge 0$ .</p>\n<p>Ta có:  ${R}^{''}(x)=\\frac{-25000{e}^{-x}{(1+5{e}^{-x})}^{2}+25000{e}^{-x}\\cdot 2(1+5{e}^{-x})\\cdot 5{e}^{-x}}{{(1+5{e}^{-x})}^{4}}=\\frac{25000{e}^{-x}(5{e}^{-x}-1)}{{(1+5{e}^{-x})}^{3}}$ .</p>\n<p>Do đó  ${f}^{{'}^{'}(x)\\ln 5}$ .</p>\n<p>Lập bảng biến thiên:</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Từ bảng biến thiên, ta thấy tốc độ bán hàng đạt tối đa vào thời điểm năm thứ hai.</p>\n<p>"
+      },
+      {
+        "questionId": "p3_q5_my8czl2q_4",
+        "number": 21,
+        "prompt": "Trong không gian với hệ tọa độ  $Oxyz$ , cho véc tơ  $\\vec{u}=(1;1;-2),\\vec{v}=(1;0;m)$ . Giá trị của  $m$  (làm tròn đến hàng phần trăm) để góc giữa  $\\vec{u}$ ,  $\\vec{v}$  bằng  $4{5}^{^\\circ}$ là bao nhiêu </p>",
+        "studentAnswer": "-0,5",
+        "correctAnswer": "-0,4",
+        "isCorrect": false,
+        "score": 0,
+        "maxScore": 0.5,
+        "explanation": "<p><b><i>Đáp án: </i></b>-0,45</p>\n<p>Ta có:  $(\\vec{u},\\vec{v})=45^\\circ \\Leftrightarrow \\cos (\\vec{u},\\vec{v})=\\frac{\\sqrt{2}}{2}$   $\\Leftrightarrow \\frac{\\vec{u}.\\vec{v}}{|\\vec{u}|.|\\vec{v}|}=\\frac{\\sqrt{2}}{2}\\Leftrightarrow \\frac{1-2m}{\\sqrt{6}.\\sqrt{1+{m}^{2}}}=\\frac{1}{\\sqrt{2}}$   $\\Leftrightarrow \\sqrt{3({m}^{2}+1)}=1-2m$   $\\Leftrightarrow \\{\\begin{aligned} &1-2m\\ge 0 \\\\ &3{m}^{2}+3=1-4m+4{m}^{2} \\end{aligned})$   $\\Leftrightarrow \\{\\begin{aligned} &m\\le \\frac{1}{2} \\\\ &{m}^{2}-4m-2=0 \\end{aligned})$   $\\Leftrightarrow m=2-\\sqrt{6}\\approx -0.4494897$ .</p>\n<p>Suy ra  $m\\approx -0.45$ </p>\n<p>"
+      },
+      {
+        "questionId": "p3_q6_my8czl3k_5",
+        "number": 22,
+        "prompt": "Trong không gian, xét hệ toạ độ  $Oxyz$  có gốc  $O$  trùng với vị trí của một giàn khoan trên biển, mặt phẳng  $(Oxy)$  trùng với mặt biển (được coi là phẳng) với trục  $Ox$  hướng về phía tây, trục  $Oy$  hướng về phía nam và trục  $Oz$  hướng thẳng đứng lên trời  $(H.2.2)$ . Đơn vị đo trong không gian  $Oxyz$ lấy theo kilômét. Một chiếc ra đa đặt tại giàn khoan có phạm vi theo dõi là  $30 km$ . Khi một chiếc tàu thám hiểm có toạ độ là  $(25;15;0)$  đối với hệ toạ độ nói trên thì khoảng cách giữa tàu và ra đa là bao nhiêu kilômét ? (<i>làm tròn kết quả đến chữ số thập phân thứ nhất</i>).</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p> $H.2.2$ </p>",
+        "studentAnswer": "29,2",
+        "correctAnswer": "29,2",
+        "isCorrect": true,
+        "score": 0.5,
+        "maxScore": 0.5,
+        "explanation": "<p><b><i>Đáp án: </i></b>29,2</p>\n<p>Theo đề ta có tọa độ của ra đa là  $(0;0;0)$  tọa độ của tàu thám hiểm là  $(25;15;0)$ . Khi đó khoảng cách giữa ra đa và tàu thám hiểm là:</p>\n<p> $d=\\sqrt{{(25-0)}^{2}+{(15-0)}^{2}+{(0-0)}^{2}}=5\\sqrt{34}\\approx 29,2$  (km)."
+      }
+    ],
+    "isAutoSubmitted": false,
+    "violationCount": 0,
+    "id": "sub_1798710111519_aez0b"
+  },
+  {
+    "studentInfo": {
       "studentId": "12B1TVK03",
       "fullName": "Nguyễn Đức Đạt",
       "className": "12B1TVK",
