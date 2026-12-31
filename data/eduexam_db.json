@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:35:01.150Z",
+  "updatedAt": "2026-12-31T05:56:59.699Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1381,6 +1381,35 @@
     }
   ],
   "examsCatalog": [
+    {
+      "shortId": "1xh5f",
+      "examId": "exam_myb5fj9lzlax",
+      "grade": "12",
+      "assignedClasses": [
+        "12B1TVK",
+        "12B2TVK"
+      ],
+      "assignedStudentCodes": [
+        "SON01",
+        "T2",
+        "T1"
+      ],
+      "allowOpenLinkAccess": true,
+      "proctoringMode": "free",
+      "openAt": "",
+      "closeAt": "",
+      "title": "ÔN KIỂM TRA CKI - ĐỀ SỐ 0002",
+      "studentLink": "https://kt.thaythucgvtoanthpt.workers.dev/s/1xh5f",
+      "directUrl": "https://kt.thaythucgvtoanthpt.workers.dev/s/1xh5f",
+      "rawUrl": "https://raw.githubusercontent.com/thaythucgvtoanthpt-dev/kiemtraonline/main/exams/1xh5f.json",
+      "durationMinutes": 90,
+      "totalQuestions": 22,
+      "passcode": "",
+      "isPublished": true,
+      "publishedAt": "2026-12-31T05:56:54.154Z",
+      "createdAt": "2026-12-31T05:54:20.361Z",
+      "updatedAt": "2026-12-31T05:56:55.600Z"
+    },
     {
       "shortId": "1fttn",
       "examId": "exam_my8czl3vwe83",
