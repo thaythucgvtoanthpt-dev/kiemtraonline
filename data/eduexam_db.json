@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:11:46.935Z",
+  "updatedAt": "2026-12-31T11:45:39.870Z",
   "students": [
     {
       "studentCode": "10B2TVK01",
@@ -1441,6 +1441,363 @@
   ],
   "exams": {},
   "submissions": [
+    {
+      "studentInfo": {
+        "studentId": "---",
+        "fullName": "1",
+        "className": "1",
+        "schoolName": "1"
+      },
+      "examId": "1xh5f",
+      "examTitle": "ÔN KIỂM TRA CKI - ĐỀ SỐ 0002",
+      "startedAt": "2026-12-31T11:45:32.283Z",
+      "submittedAt": "2026-12-31T11:45:38.537Z",
+      "durationSeconds": 6,
+      "totalScore": 0,
+      "maxScore": 10,
+      "percentage": 0,
+      "part1Score": 0,
+      "part1Max": 3,
+      "part2Score": 0,
+      "part2Max": 4,
+      "part3Score": 0,
+      "part3Max": 3,
+      "part1Details": [
+        {
+          "questionId": "p1_q1_myb5fj8i_0",
+          "number": 1,
+          "prompt": "Cho hàm số  $y=f\\left(x\\right)$  có đồ thị là đường cong trong hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>",
+          "correctAnswer": "A",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>Dựa vào đồ thị hàm số ta thấy hàm số nghịch biến trên  $\\left(-\\infty ;0\\right)$  và  $\\left(2;+\\infty\\right)$ <b>.</b></p>\n<p>"
+        },
+        {
+          "questionId": "p1_q2_myb5fj8j_1",
+          "number": 2,
+          "prompt": "Tìm giá trị lớn nhất  $M$  của hàm số  $y=x^{3}+3x^{2}-9x-6$  trên đoạn  $\\left[-1;2\\right].$ </p>",
+          "correctAnswer": "C",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p> $y'=3x^{2}+6x-9=0\\Leftrightarrow \\left[\\begin{aligned} x=1 \\\\ x=-3\\notin \\left[-1;2\\right]. \\end{aligned}\\right.$  Ta có  $\\begin{cases} y\\left(-1\\right)=5 \\\\ y\\left(1\\right)=-11 \\\\ y\\left(2\\right)=-4 \\end{cases}$ <b>.</b></p>\n<p>Vậy giá trị lớn nhất của hàm số  $y=x^{3}+3x^{2}-9x-6$ trên đoạn  $\\left[-1;2\\right]$ là  $M=5$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q3_myb5fj8k_2",
+          "number": 3,
+          "prompt": "Tiệm cận ngang của đồ thị hàm số  $y=\\left[2x-2\\right)$  là</p>",
+          "correctAnswer": "B",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p> $\\bigcap_{x\\to \\pm \\infty} limy=\\bigcap_{x\\to \\pm \\infty} \\lim\\left[2x-2\\right)=2$ </p>\n<p>Tiệm cận ngang của đồ thị hàm số  $y=2$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q4_myb5fj8m_3",
+          "number": 4,
+          "prompt": "Cho hàm số  $y=\\left[ax+1\\right)$  có đồ thị như hình vẽ dưới đây:</p>\n<p><b><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></b></p>\n<p>Tổng  $S=a+c+d$  bằng</p>",
+          "correctAnswer": "A",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>ĐTHS cắt trục hoành tại điểm  $\\left(1\\;;\\;0\\right)$  nên  $a=-1$ .</p>\n<p>ĐTHS cắt trục tung tại điểm  $\\left(0\\;;\\;1\\right)$  nên  $d=1$ .</p>\n<p>ĐTHS có tiệm cận đứng là đường thẳng  $x=-1$  nên  $\\left[-d\\right)=-1\\Rightarrow c=1$ .</p>\n<p>Vậy  $S=a+c+d=1$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q5_myb5fj8o_4",
+          "number": 5,
+          "prompt": "Cho hình chóp  $S.ABC$ .Góc giữa  $\\overrightarrow{SB}$ và  $\\overrightarrow{SC}$ là</p>",
+          "correctAnswer": "C",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p><b><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></b></p>\n<p>Ta có:  $\\left(\\overrightarrow{SB},\\overrightarrow{SC}\\right)=\\widehat{BSC}$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q6_myb5fj8o_5",
+          "number": 6,
+          "prompt": "Cho hình lập phương  $ABCD.A'B'C'D'$ . Mệnh đề nào sau đây <b>sai</b>?</p>",
+          "correctAnswer": "B",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p> $\\text{Kết} \\text{quả} \\text{hình} \\text{ảnh} cho \\text{hình} \\text{lập} \\text{phương}$ </p>\n<p>Mệnh đề sai là:  $\\overrightarrow{AB}=\\overrightarrow{CD}$ ,  $\\overrightarrow{AB}$  và  $\\overrightarrow{CD}$  là hai Vectơ đối nhau.</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q7_myb5fj8q_6",
+          "number": 7,
+          "prompt": "Cho hình hộp chữ nhật  $ABCD\\cdot A$  (tham khảo hình vẽ duới đây).</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Khẳng định nào dưới đây là đúng?</p>",
+          "correctAnswer": "D",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>    Ta có khẳng định đúng là  $\\overrightarrow{AB}=\\vec{D}C$  (hai vecto bằng nhau).</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q8_myb5fj8r_7",
+          "number": 8,
+          "prompt": "Trong không gian với hệ tọa độ  $Oxyz$ , cho  $\\vec{a}=-\\vec{i}+3\\vec{j}-2\\vec{k}$ . Tọa độ của vecto  $\\vec{a}$  là:</p>",
+          "correctAnswer": "B",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>Ta có:<b> </b> $\\vec{a}=-\\vec{i}+3\\vec{j}-2\\vec{k}$  nên tọa độ vecto  $\\vec{a}$  là:  $\\vec{a}=\\left(-1;3;-2\\right)$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q9_myb5fj8s_8",
+          "number": 9,
+          "prompt": "Trong không gian  $O\\;xyz$ , cho  $A\\left(2;-1;0\\right)$  và  $B\\left(1;1;-3\\right)$ . Vectơ  $\\overrightarrow{AB}$  có tọa độ là</p>",
+          "correctAnswer": "B",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>Ta có $A\\left(2;-1;0\\right)$ ,  $B\\left(1;1;-3\\right)$ .</p>\n<p> $\\Rightarrow \\overrightarrow{AB}=\\left(1-2;1+1;-3-0\\right)=\\left(-1;2;-3\\right)$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q10_myb5fj8t_9",
+          "number": 10,
+          "prompt": "Trong không gian với hệ trục tọa độ  $Oxyz$ , cho  $\\vec{a}=\\left(2;-3;3\\right)$ ,  $\\vec{b}=\\left(0;2;-1\\right)$ ,  $\\vec{c}=\\left(3;-1;5\\right)$ . Tìm tọa độ của vectơ  $\\vec{u}=2\\vec{a}+3\\vec{b}-2\\vec{c}$ .</p>",
+          "correctAnswer": "B",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>Ta có:  $2\\vec{a}=\\left(4;-6;6\\right)$ ,  $3\\vec{b}=\\left(0;6;-3\\right)$ ,  $-2\\vec{c}=\\left(-6;2;-10\\right)$   $\\Rightarrow \\vec{u}=2\\vec{a}+3\\vec{b}-2\\vec{c}=\\left(-2;2;-7\\right)$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q11_myb5fj8w_10",
+          "number": 11,
+          "prompt": "Cho mẫu số liệu ghép nhóm</p>\n<p><b><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></b></p>\n<p>Hãy tìm khoảng biến thiên của mẫu số liệu ghép nhóm trên</p>",
+          "correctAnswer": "A",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p> $R=9,4-8,4=1$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p1_q12_myb5fj8y_11",
+          "number": 12,
+          "prompt": "Mỗi ngày bác Hương đều đi bộ để rèn luyện sức khỏe. Quãng đường đi bộ mỗi ngày (đơn vị: km) của bác Hương trong 20 ngày được thống kê lại ở bảng sau:</p>\n<table><tr><td><p>Quãng đường (km)</p>\n</td><td><p> $\\left]2,7;\\;3,0\\right]$ </p>\n</td><td><p> $\\left]3,0;\\;3,3\\right]$ </p>\n</td><td><p> $\\left]3,3;\\;3,6\\right]$ </p>\n</td><td><p> $\\left]3,6;\\;3,9\\right]$ </p>\n</td><td><p> $\\left]3,9;\\;4,2\\right]$ </p>\n</td></tr>\n<tr><td><p>Số ngày</p>\n</td><td><p>3</p>\n</td><td><p>6</p>\n</td><td><p>5</p>\n</td><td><p>4</p>\n</td><td><p>2</p>\n</td></tr>\n</table>\n<p>Phương sai của mẫu số liệu ghép nhóm là (làm tròn đến hàng phần trăm)</p>",
+          "correctAnswer": "B",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.25,
+          "explanation": "<p>Cỡ mẫu:  $n=20$ .</p>\n<table><tr><td><p>Quãng đường (km)</p>\n</td><td><p> $\\left]2,7;\\;3,0\\right]$ </p>\n</td><td><p> $\\left]3,0;\\;3,3\\right]$ </p>\n</td><td><p> $\\left]3,3;\\;3,6\\right]$ </p>\n</td><td><p> $\\left]3,6;\\;3,9\\right]$ </p>\n</td><td><p> $\\left]3,9;\\;4,2\\right]$ </p>\n</td></tr>\n<tr><td><p>Giá trị đại diện</p>\n</td><td><p>2,85</p>\n</td><td><p>3,15</p>\n</td><td><p>3,45</p>\n</td><td><p>3,75</p>\n</td><td><p>4,05</p>\n</td></tr>\n<tr><td><p>Số ngày</p>\n</td><td><p>3</p>\n</td><td><p>6</p>\n</td><td><p>5</p>\n</td><td><p>4</p>\n</td><td><p>2</p>\n</td></tr>\n</table>\n<p>Số trung bình của mẫu số liệu ghép nhóm là</p>\n<p> $x'''=\\left[2,85.3+3,15.6+3,45.5+3,75.4+4,05.2\\right)=3,39$ .</p>\n<p>Phương sai của mẫu số liệu ghép nhóm là</p>\n<p> $S^{2}=\\left[1\\right)\\left(2,85^{2}.3+3,15^{2}.6+3,45^{2}.5+3,75^{2}.4+4,05^{2}.2\\right)-3,39^{2}\\approx 0,13$ ."
+        }
+      ],
+      "part2Details": [
+        {
+          "questionId": "p2_q1_myb5fj92_0",
+          "number": 13,
+          "prompt": "Cho đồ thị hàm số  $y=f\\left(x\\right)=\\left[ax^{2}+bx+c\\right)$  như hình vẽ.</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>",
+          "items": [
+            {
+              "key": "a",
+              "text": "Hàm số nghịch biến trên khoảng  $\\left(0;+\\infty\\right)$",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "b",
+              "text": "Điểm cực tiểu của đồ thị hàm số là  $\\left(1;4\\right)$",
+              "correctAnswer": true,
+              "isCorrect": false
+            },
+            {
+              "key": "c",
+              "text": "Giá trị nhỏ nhất của hàm số trên khoảng  $\\left(0;+\\infty\\right)$  là  $4$",
+              "correctAnswer": true,
+              "isCorrect": false
+            },
+            {
+              "key": "d",
+              "text": "Khoảng cách từ điểm cực tiểu đến tiệm cận xiên của đồ thị hàm số bằng  $\\left[\\left]2\\right[\\right)$",
+              "correctAnswer": true,
+              "isCorrect": false
+            }
+          ],
+          "correctItemCount": 0,
+          "score": 0,
+          "maxScore": 1,
+          "explanation": "<p><b>a) Sai.</b></p>\n<p>Hàm số nghịch biến trên khoảng  $\\left(-1;0\\right)$  và  $\\left(0;1\\right)$ .</p>\n<p><b>b) Đúng.</b></p>\n<p>Điểm cực tiểu của đồ thị hàm số là  $\\left(1;4\\right)$ .</p>\n<p><b>c) Đúng.</b></p>\n<p>Trên khoảng  $\\left(0;+\\infty\\right)$  hàm số đạt giá trị nhỏ nhất bằng  $4$  tại điểm  $x=1$  .</p>\n<p><b>d) Đúng.</b></p>\n<p>Tiệm cận xiên của đồ thị hàm số đia qua 2 điểm  $\\left(-2;0\\right)\\;;\\;\\left(0;2\\right)$  nên có phương trình  $y=x+2$  hay  $x-y+2=0$  .</p>\n<p>Điểm cực tiểu của đồ thị hàm số là  $\\left(1;4\\right)$ .</p>\n<p>Vậy khoảng cách cần tìm là  $d=\\left[\\left|1-4+2\\right|\\right)=\\left[\\left]2\\right[\\right)$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p2_q2_myb5fj94_1",
+          "number": 14,
+          "prompt": "Trong không gian cho các vectơ  $\\overrightarrow{OM}=2\\vec{i}-3\\vec{j}+5\\vec{k}$ ,  $\\overrightarrow{ON}=2\\overrightarrow{OM}$  và  $P\\left(1;-2;2\\right)$ .</p>",
+          "items": [
+            {
+              "key": "a",
+              "text": "Tọa độ của điểm  $M$  là  $M\\left(2;-3;5\\right)$",
+              "correctAnswer": true,
+              "isCorrect": false
+            },
+            {
+              "key": "b",
+              "text": "Tọa độ của điểm  $N$  là  $N\\left(-6;4;10\\right)$",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "c",
+              "text": "a điểm  $M,\\;\\;N,\\;\\;P$  thẳng hàng",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "d",
+              "text": "Tọa độ điểm  $Q$  để 4 tứ giác  $MNPQ$   tạo thành hình bình hành là  $Q\\left(1;1;3\\right)$",
+              "correctAnswer": false,
+              "isCorrect": false
+            }
+          ],
+          "correctItemCount": 0,
+          "score": 0,
+          "maxScore": 1,
+          "explanation": "<p>a) Đúng.</p>\n<p> $\\overrightarrow{OM}=2\\vec{i}-3\\vec{j}+5\\vec{k}$  nên  $M\\left(2;-3;5\\right)$ .</p>\n<p>b) Sai.</p>\n<p>Ta có:  $\\overrightarrow{ON}=2\\overrightarrow{OM}=4\\vec{i}-6\\vec{j}+10\\vec{k}$  nên  $N\\left(4;-6;10\\right)$ </p>\n<p>c) Sai.</p>\n<p>Ta có:  $M\\left(2;-3;5\\right)$ ,  $N\\left(4;-6;10\\right)$ ,  $P\\left(1;-2;2\\right)$ .</p>\n<p>Do  đó  $\\overrightarrow{MN}=\\left(2;-3;5\\right);\\;\\;\\overrightarrow{MP}=\\left(-1;1;-3\\right)$ .</p>\n<p>Mặt khác  $\\left[2\\right)\\ne \\left[-3\\right)$  nên  $\\overrightarrow{MN},\\overrightarrow{MP}$  không cùng phương.</p>\n<p>Vậy ba điểm  $M,\\;\\;N,\\;\\;P$  không thẳng hàng.</p>\n<p>d) Sai.</p>\n<p>Ta có ba điểm  $M,\\;\\;N,\\;\\;P$  không thẳng hàng. Do đó tứ giác  $MNPQ$  tạo thành hình bình hành khi  $\\overrightarrow{MN}=\\overrightarrow{QP}$ .</p>\n<p>Gọi  $Q\\left(x;y;z\\right)$ , khi đó  $\\overrightarrow{QP}=\\left(1-x;-2-y;2-z\\right)$ .</p>\n<p> $\\overrightarrow{MN}=\\overrightarrow{QP}\\Leftrightarrow \\begin{cases} 1-x=2 \\\\ -2-y=-3 \\\\ 2-z=5 \\end{cases}\\Leftrightarrow \\begin{cases} x=-1 \\\\ y=1 \\\\ z=-3 \\end{cases}$ .</p>\n<p>Vậy  $Q\\left(-1;1;-3\\right)$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p2_q3_myb5fj95_2",
+          "number": 15,
+          "prompt": "Trong không gian với hệ tọa độ  $Oxyz$  cho các điểm  $A\\left(2;-1;4\\right),B\\left(1;3;2\\right),C\\left(-2;7;6\\right)$  và  $M\\left(a;0;b\\right),P\\left(x_{P};y_{P};z_{P}\\right)$  với  $x_{P};y_{P};z_{P}\\in \\mathbb{Z}$  và  $P$  thuộc đoạn thẳng  $AC$ .</p>",
+          "items": [
+            {
+              "key": "a",
+              "text": "$\\overrightarrow{AB}=\\left(-1;4;-2\\right)$",
+              "correctAnswer": true,
+              "isCorrect": false
+            },
+            {
+              "key": "b",
+              "text": "$BC=\\left]33\\right[$",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "c",
+              "text": "ố điểm  $P$  là  $4$",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "d",
+              "text": "Khi  $MA+MB$  nhỏ nhất thì  $2a+b=7$",
+              "correctAnswer": true,
+              "isCorrect": false
+            }
+          ],
+          "correctItemCount": 0,
+          "score": 0,
+          "maxScore": 1,
+          "explanation": "<p>a) Đúng. </p>\n<p>b) Sai. Vì  $BC=\\left]\\left(-2-1\\right)^{2}+\\left(7-3\\right)^{2}+\\left(6-2\\right)^{2}\\right[=\\left]41\\right[$ .</p>\n<p>c) Sai. Vì  $I\\left(0;3;5\\right)$  là trung điểm của  $AC$ , dễ thấy  $P\\equiv I$  là một điểm cần tìm. Vì mỗi điểm  $P$  thuộc đoạn  $AI,P\\ne I$  thoả mãn đề bài ta luôn có một điểm  $P$  nữa thuộc đoạn  $CP,P\\ne I$ , điều nay có được do tính chất đối xứng của đoạn thẳng  $AC$  qua  $I\\left(0;3;5\\right)$ .</p>\n<p>Suy ra số điểm  $P$  thoả mãn đề bài là số lẻ.</p>\n<p>d) Đúng. </p>\n<p>Ta có  $M\\left(a;0;b\\right)\\in \\left(Oxz\\right)$  và hai điểm  $A,B$  nằm khác phía đối với mặt phẳng  $\\left(Oxz\\right)$  nên  $MA+MB$  nhỏ nhất khi  $M=AB\\cap \\left(Oxz\\right)$  hay  $A,B,M$  thẳng hàng, khi đó  $\\overrightarrow{AM},\\overrightarrow{AB}$  cùng phương.</p>\n<p> $\\overrightarrow{AB}=\\left(-1;4;-2\\right),\\overrightarrow{AM}=\\left(a-2;1;b-4\\right)$ . </p>\n<p>Suy ra  $\\overrightarrow{AM},\\overrightarrow{AB}$  cùng phương khi:  $\\left[a-2\\right)=\\left[1\\right)=\\left[b-4\\right)\\Rightarrow \\begin{cases} a=\\left[7\\right) \\\\ b=\\left[7\\right) \\end{cases}\\Rightarrow 2a+b=7$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p2_q4_myb5fj97_3",
+          "number": 16,
+          "prompt": "ảng sau biểu diễn mẫu số liệu ghép nhóm thống kê mức lương của một </p>\n<p>   công ty (đơn vị: triệu đồng).</p>\n<table><tr><td><p> Nhóm </p>\n</td><td><p> Tần số </p>\n</td></tr>\n<tr><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAKAEAAIBCQAAAACwWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAqAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///9gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzEwOzE1KQBgAMAAtABsAMAAugAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzEwIDsgMTUpfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMQACAIgwAAIAgjsAAgCIMQACAIg1AAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgByEmbGchJmxpgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /> </p>\n</td><td><p> 15 </p>\n</td></tr>\n<tr><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAMAEAAIBCQAAAADQWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAsAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+ABAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzE1OzIwKf9gAMAArgCWAMAAwAAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzE1IDsgMjApfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMQACAIg1AAIAgjsAAgCIMgACAIgwAAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgBmF2afZhdmn5gAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /> </p>\n</td><td><p> 18 </p>\n</td></tr>\n<tr><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAOAEAAICCQAAAADzWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAuAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzIwOzI1KQCKAMAAtACWAMAAugAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzIwIDsgMjUpfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMgACAIgwAAIAgjsAAgCIMgACAIg1AAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgBLFWZxSxVmcZgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /> </p>\n</td><td><p> 10 </p>\n</td></tr>\n<tr><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAOAEAAICCQAAAADzWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAuAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzI1OzMwKQCKAMAArgCKAMAAwAAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzI1IDsgMzApfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMgACAIg1AAIAgjsAAgCIMwACAIgwAAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgDHDWY7xw1mO5gAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /> </p>\n</td><td><p> 10 </p>\n</td></tr>\n<tr><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAOAEAAICCQAAAADzWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAuAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzMwOzM1KQB+AMAAtACKAMAAugAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzMwIDsgMzUpfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMwACAIgwAAIAgjsAAgCIMwACAIg1AAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgCMFWb9jBVm/ZgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /></p>\n</td><td><p> 5 </p>\n</td></tr>\n<tr><td><p><img src=\"data:image/x-wmf;base64,183GmgAAAAAAAOAEAAICCQAAAADzWAEACQAAA00BAAACAKEAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAIAAuAECwAAACYGDwAMAE1hdGhUeXBlAABQABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+gBAAAxgEAAAUAAAAJAgAAAAIFAAAAFAJgARwAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAABIAAAAyCgAAAAAHAAAAWzM1OzQwKQB+AMAArgCWAMAAwAAAA6EAAAAmBg8AOAFBcHBzTUZDQwEAEQEAABEBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmH1RlWCBJbnB1dCBMYW5ndWFnZQB7WzM1IDsgNDApfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAglsAAgCIMwACAIg1AAIAgjsAAgCINAACAIgwAAIAgikAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQAAmACKBQAACgDjFWap4xVmqZgAigWw1Q8DBAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /></p>\n</td><td><p> 2 </p>\n</td></tr>\n<tr><td><p> </p>\n</td><td><p> <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAEAEwAECCQAAAACTWwEACQAAA6ABAAACAJgAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALAAUAECwAAACYGDwAMAE1hdGhUeXBlAAAwABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///8ABAAAhgEAAAUAAAAJAgAAAAIFAAAAFAJgAXoCHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7////Qyw8DXB8xdUAAAAAEAAAALQEAAAoAAAAyCgAAAAACAAAANjDAAAADBQAAABQCYAE6ABwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////0MsPA1wfMXVAAAAABAAAAC0BAQAEAAAA8AEAAAkAAAAyCgAAAAABAAAAbgAAAwUAAAAUAmABVAEcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wAfwAACgB4z4QG/v///9DLDwNcHzF1QAAAAAQAAAAtAQAABAAAAPABAQAJAAAAMgoAAAAAAQAAAD15AAOYAAAAJgYPACUBQXBwc01GQ0MBAP4AAAD+AAAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZhpUZVggSW5wdXQgTGFuZ3VhZ2UAe249NjB9ABNXaW5BbGxCYXNpY0NvZGVQYWdlcwARBVRpbWVzIE5ldyBSb21hbgARA1N5bWJvbAARBUNvdXJpZXIgTmV3ABEETVQgRXh0cmEAEgAIIS8n8l8hjyEvR19BUPIfHkFQ9BUPQQD0RfQl9I9CX0EA9BAPQ19BAPIfIKXyCiX0jyH0EA9BAPQPSPQX9I9BAPIaX0RfRfRfRfRfQQ8MAQABAAECAgICAAIAAQEBAAMAAQAEAAAKAQAQAAAAAAAAAA8BAgCDbgACBIY9AD0CAIg2AAIAiDAAAAAACgAAACYGDwAKAP////8BAAAAAAAcAAAA+wIQAAcAAAAAALwCAAAAAAECAiJTeXN0ZW0AzpgAigUAAAoAZRZmzmUWZs6YAIoFsNUPAwQAAAAtAQEABAAAAPABAAADAAAAAAA=\" /> </p>\n</td></tr>\n</table>",
+          "items": [
+            {
+              "key": "a",
+              "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên là:  $R=30$",
+              "correctAnswer": true,
+              "isCorrect": false
+            },
+            {
+              "key": "b",
+              "text": "Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là:  $\\Delta_{Q}=3$",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "c",
+              "text": "hương của mẫu số liệu ghép nhóm trên làm tròn đến hàng phần trăm là  $48,13$",
+              "correctAnswer": false,
+              "isCorrect": false
+            },
+            {
+              "key": "d",
+              "text": "Độ lệch chuẩn của mẫu số liệu ghép nhóm của công ty trên làm tròn đến hàng đơn vị là:  $7$",
+              "correctAnswer": true,
+              "isCorrect": false
+            }
+          ],
+          "correctItemCount": 0,
+          "score": 0,
+          "maxScore": 1,
+          "explanation": "<p>a) Đúng</p>\n<p> Khoảng biến thiên của mẫu số liệu ghép nhóm trên là: <img src=\"data:image/x-wmf;base64,183GmgAAAAAAACAKwAEBCQAAAADwVQEACQAAA7wBAAACAKsAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALAASAKCwAAACYGDwAMAE1hdGhUeXBlAAAwABIAAAAmBg8AGgD/////AAAQAAAAwP///8b////gCQAAhgEAAAUAAAAJAgAAAAIFAAAAFAJgAbwCHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAABAAAAAyCgAAAAAGAAAANDAxMDMwwADmAcAANALAAAADBQAAABQCYAFGABwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AEAAAkAAAAyCgAAAAABAAAAUgAAAwUAAAAUAmABkAEcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wAYgAACgBIa1gI/v///2jLjwCMH+x2QAAAAAQAAAAtAQAABAAAAPABAQAMAAAAMgoAAAAAAwAAAD0tPdXoAr4CAAOrAAAAJgYPAEsBQXBwc01GQ0MBACQBAAAkAQAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZiBUZVggSW5wdXQgTGFuZ3VhZ2UAe1I9NDAtMTA9MzB9ABNXaW5BbGxCYXNpY0NvZGVQYWdlcwARBVRpbWVzIE5ldyBSb21hbgARA1N5bWJvbAARBUNvdXJpZXIgTmV3ABEETVQgRXh0cmEAEgAIIS8n8l8hjyEvR19BUPIfHkFQ9BUPQQD0RfQl9I9CX0EA9BAPQ19BAPIfIKXyCiX0jyH0EA9BAPQPSPQX9I9BAPIaX0RfRfRfRfRfQQ8MAQABAAECAgICAAIAAQEBAAMAAQAEAAAKAQAQAAAAAAAAAA8BAgCDUgACBIY9AD0CAIg0AAIAiDAAAgSGEiItAgCIMQACAIgwAAIEhj0APQIAiDMAAgCIMAAAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQC9cQWKAAAACgB7Ema9exJmvXEFigBI1Y8ABAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /></p>\n<p>b) Sai</p>\n<p>Tần số tích lũy của các nhóm lần lượt là <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAMAeQAIACQAAAACRQgEACQAAA8ACAAACAFEBAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAsAeCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b///+AHgAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAUABHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAABAAAAAyCgAAAAAGAAAAMTIzNDU2AwUlBTEFJQUrBcABBQAAABQCgAEgAxwAAAD7AoD+AAAAAAAAkAEAAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AEAACEAAAAyCgAAAAARAAAAMTUsMzMsNDMsNTMsNTgsNjAAwAC0AL4DwACuALwDwACuAL4DwACuALQDwAC0AMADwAAAAwUAAAAUAoABNAAcAAAA+wKA/gAAAAAAAJABAQAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQAABAAAAPABAQAZAAAAMgoAAAAADAAAAGNmY2ZjZmNmY2ZjZqgAQgSoAIQEqACCBKgAhASoAIAEqAAAAwUAAAAUAoABHgIcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wAbgAACgDoa1gI/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAAAQAAAAMgoAAAAABgAAAD09PT09PRQFHgU4BSIFLgUAA1EBAAAmBg8AlwJBcHBzTUZDQwEAcAIAAHACAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmUFRlWCBJbnB1dCBMYW5ndWFnZQB7YyBmXzE9MTUsIGMgZl8yPTMzLCBjIGZfMz00MywgYyBmXzQ9NTMsIGMgZl81PTU4LCBjIGZfNj02MH0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAINjAAIAg2YADwADABsAAAsBAA8BAgCIMQAADwABAQAKDwECBIY9AD0CAIgxAAIAiDUAAgCCLAACAINjAAIAg2YADwADABsAAAsBAA8BAgCIMgAADwABAQAKDwECBIY9AD0CAIgzAAIAiDMAAgCCLAACAINjAAIAg2YADwADABsAAAsBAA8BAgCIMwAADwABAQAKDwECBIY9AD0CAIg0AAIAiDMAAgCCLAACAINjAAIAg2YADwADABsAAAsBAA8BAgCINAAADwABAQAKDwECBIY9AD0CAIg1AAIAiDMAAgCCLAACAINjAAIAg2YADwADABsAAAsBAA8BAgCINQAADwABAQAKDwECBIY9AD0CAIg1AAIAiDgAAgCCLAACAINjAAIAg2YADwADABsAAAsBAA8BAgCINgAADwABAQAKDwECBIY9AD0CAIg2AAIAiDAAAADHCgAAACYGDwAKAP////8BAAAAAAAcAAAA+wIQAAcAAAAAALwCAAAAAAECAiJTeXN0ZW0AAHEFigAAAAoAWRJmAFkSZgBxBYoASNWPAAQAAAAtAQAABAAAAPABAQADAAAAAAA=\" /></p>\n<p>Ta có: <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAIAH4AMBCQAAAABwWgEACQAAA18CAAAEAMQAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALgA4AHCwAAACYGDwAMAE1hdGhUeXBlAADAABIAAAAmBg8AGgD/////AAAQAAAAwP///7j///9ABwAAmAMAAAgAAAD6AgAAEAAAAAAAAAIEAAAALQEAAAUAAAAUAgACQAAFAAAAEwIAAi4BBQAAABQCAALGAgUAAAATAgACaAQFAAAACQIAAAACBQAAABQCbgHaAhwAAAD7AoD+AAAAAAAAkAEAAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAKAAAAMgoAAAAAAgAAADYwwAAAAwUAAAAUAmAC0AUcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQIABAAAAPABAQAKAAAAMgoAAAAAAgAAADE1wAAAAwUAAAAUAowDXQAcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAgAKAAAAMgoAAAAAAgAAADQ04AIAAwUAAAAUAm4BWgAcAAAA+wKA/gAAAAAAAJABAQAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQIABAAAAPABAQAJAAAAMgoAAAAAAQAAAG4AAAMFAAAAFAJgApQBHAAAAPsCgP4AAAAAAACQAQAAAAEAAgAQU3ltYm9sALwAAAoA6GtYCP7///9oy48AjB/sdkAAAAAEAAAALQEBAAQAAADwAQIACgAAADIKAAAAAAIAAAA9PToDAAPEAAAAJgYPAH4BQXBwc01GQ0MBAFcBAABXAQAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZjFUZVggSW5wdXQgTGFuZ3VhZ2UAe1xmcmFje259ezR9PVxmcmFjezYwfXs0fT0xNX0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwEDAAsAAA8AAQAPAQIAg24AAA8AAQAPAQIAiDQAAAACBIY9AD0DAAsAAA8AAQAPAQIAiDYAAgCIMAAADwABAA8BAgCINAAAAAIEhj0APQIAiDEAAgCINQAAAAoAAAAmBg8ACgD/////AQAAAAAACAAAAPoCAAAAAAAAAAAAAAQAAAAtAQIAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtAABxBYoAAAAKAE8OZgdPDmYHcQWKAEjVjwAEAAAALQEDAAQAAADwAQEAAwAAAAAA\" /> suy ra nhóm 1 là nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bẳng 15. Xét nhóm 1 là nhóm $[10;15]$ có <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAAAMQAIACQAAAABRUAEACQAAAwsCAAACAMMAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAgAMCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b////ACwAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAWAIHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAAAkAAAAyCgAAAAABAAAAMXnAAQUAAAAUAoABOAIcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAAASAAAAMgoAAAAABwAAADEwLDUsMTUAwAC6AMoCtAAQA8AAAAMFAAAAFAKAAUAAHAAAAPsCgP4AAAAAAACQAQEAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAAAQAAADwAQEADAAAADIKAAAAAAMAAABzaG7CAgR+AwADBQAAABQCgAE2ARwAAAD7AoD+AAAAAAAAkAEAAAABAAIAEFN5bWJvbAB2AAAKAOhrWAj+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AEAAAwAAAAyCgAAAAADAAAAPT09zCYE4gMAA8MAAAAmBg8AewFBcHBzTUZDQwEAVAEAAFQBAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmJ1RlWCBJbnB1dCBMYW5ndWFnZQB7cz0xMCwgaD01LCBuXzE9MTV9ABNXaW5BbGxCYXNpY0NvZGVQYWdlcwARBVRpbWVzIE5ldyBSb21hbgARA1N5bWJvbAARBUNvdXJpZXIgTmV3ABEETVQgRXh0cmEAEgAIIS8n8l8hjyEvR19BUPIfHkFQ9BUPQQD0RfQl9I9CX0EA9BAPQ19BAPIfIKXyCiX0jyH0EA9BAPQPSPQX9I9BAPIaX0RfRfRfRfRfQQ8MAQABAAECAgICAAIAAQEBAAMAAQAEAAAKAQAQAAAAAAAAAA8BAgCDcwACBIY9AD0CAIgxAAIAiDAAAgCCLAACAINoAAIEhj0APQIAiDUAAgCCLAACAINuAA8AAwAbAAALAQAPAQIAiDEAAA8AAQEACg8BAgSGPQA9AgCIMQACAIg1AAAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtANBxBYoAAAAKAEsRZtBLEWbQcQWKAEjVjwAEAAAALQEAAAQAAADwAQEAAwAAAAAA\" /></p>\n<p>Ta có tứ phân vị thứ nhất là: <img src=\"data:image/x-wmf;base64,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\" /></p>\n<p>Ta có: <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAIAJ4AMACQAAAABxVAEACQAAA24CAAAEAM4AAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALgA4AJCwAAACYGDwAMAE1hdGhUeXBlAADAABIAAAAmBg8AGgD/////AAAQAAAAwP///7j///9ACQAAmAMAAAgAAAD6AgAAEAAAAAAAAAIEAAAALQEAAAUAAAAUAgACQAAFAAAAEwIAAtwBBQAAABQCAAJ0AwUAAAATAgACMAYFAAAACQIAAAACBQAAABQCbgFOABwAAAD7AoD+AAAAAAAAkAEAAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAPAAAAMgoAAAAABQAAADMzLjYwozQDwABgAMAAAAMFAAAAFAJgAsIHHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQECAAQAAADwAQEACgAAADIKAAAAAAIAAAA0NcAAAAMFAAAAFAKMA7QAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEBAAQAAADwAQIACgAAADIKAAAAAAIAAAA0NMQDAAMFAAAAFAJuAQgBHAAAAPsCgP4AAAAAAACQAQEAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQECAAQAAADwAQEACQAAADIKAAAAAAEAAABuAAADBQAAABQCYAJCAhwAAAD7AoD+AAAAAAAAkAEAAAABAAIAEFN5bWJvbADCAAAKAGhpWAj+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AECAAoAAAAyCgAAAAACAAAAPT1UBAADzgAAACYGDwCRAUFwcHNNRkNDAQBqAQAAagEAAERlc2lnbiBTY2llbmNlLCBJbmMuAAUBAAcERFNNVDcAAWY1VGVYIElucHV0IExhbmd1YWdlAHtcZnJhY3szIG59ezR9PVxmcmFjezMuNjB9ezR9PTQ1fQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQMACwAADwABAA8BAgCIMwACAINuAAAPAAEADwECAIg0AAAAAgSGPQA9AwALAAAPAAEADwECAIgzAAIAgi4AAgCINgACAIgwAAAPAAEADwECAIg0AAAAAgSGPQA9AgCINAACAIg1AAAAYQoAAAAmBg8ACgD/////AQAAAAAACAAAAPoCAAAAAAAAAAAAAAQAAAAtAQIAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtAABxBYoAAAAKAJkSZo+ZEmaPcQWKAEjVjwAEAAAALQEDAAQAAADwAQEAAwAAAAAA\" /> mà <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAMAHwAEBCQAAAAAQWAEACQAAA4EBAAACAKQAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALAAcAHCwAAACYGDwAMAE1hdGhUeXBlAAAwABIAAAAmBg8AGgD/////AAAQAAAAwP///8b///+ABwAAhgEAAAUAAAAJAgAAAAIFAAAAFAJgAToAHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAABAAAAAyCgAAAAAGAAAANDM0NTUzwAAuAsAAKALAAAADBQAAABQCYAH8ARwAAAD7AoD+AAAAAAAAkAEAAAABAAIAEFN5bWJvbAADAAAKAAhqWAj+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AEAAAoAAAAyCgAAAAACAAAAPDz0AgADpAAAACYGDwA+AUFwcHNNRkNDAQAXAQAAFwEAAERlc2lnbiBTY2llbmNlLCBJbmMuAAUBAAcERFNNVDcAAWYeVGVYIElucHV0IExhbmd1YWdlAHs0Mzw0NTw1M30AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAIg0AAIAiDMAAgSGPAA8AgCINAACAIg1AAIEhjwAPAIAiDUAAgCIMwAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtAOdxBYoAAAAKAI4TZueOE2bncQWKAEjVjwAEAAAALQEAAAQAAADwAQEAAwAAAAAA\" /> suy ra nhóm 4 là nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bẳng 45. Xét nhóm 4 là nhóm $[25;30]$ có <img src=\"data:image/x-wmf;base64,183GmgAAAAAAACALQAIACQAAAABxVwEACQAAA1ICAAACANkAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAiALCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b////gCgAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAXcHHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAAAkAAAAyCgAAAAABAAAANHnAAQUAAAAUAoABMgIcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAAASAAAAMgoAAAAABwAAADI1LDUsMTAAwAC0ANQBtAA6A8AAAAMFAAAAFAKAAS4AHAAAAPsCgP4AAAAAAACQAQEAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAAAQAAADwAQEACgAAADIKAAAAAAIAAAB0bpAGAAMFAAAAFAKAAQYBHAAAAPsCgP4AAAAAAACQAQAAAAEAAgAQU3ltYm9sADAAAAoA6GtYCP7///9oy48AjB/sdkAAAAAEAAAALQEBAAQAAADwAQAADAAAADIKAAAAAAMAAAA9PT3bVAMMBAADBQAAABQCgAE8BBwAAAD7AoD+AAAAAAAAkAEAAACGAAIAIEtvenVrYSBHb3RoaWMgUHJvIEIAaMuPAIwf7HZAAAAABAAAAC0BAAAEAAAA8AEBAAoAAAAyCgAAAAACAAAAqE8AAwAA2QAAACYGDwCoAUFwcHNNRkNDAQCBAQAAgQEAAERlc2lnbiBTY2llbmNlLCBJbmMuAAUBAAcERFNNVDcAAWYqVGVYIElucHV0IExhbmd1YWdlAHt0PTI1LCBcbWlkPTUsIG5fND0xMH0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAIN0AAIEhj0APQIAiDIAAgCINQACAIIsABNXaW5BbGxDb2RlUGFnZXMAEQZLb3p1a2EgR290aGljIFBybyBCAAgFAAIAfyMiAgSGPQA9AgCINQACAIIsAAIAg24ADwADABsAAAsBAA8BAgCINAAADwABAQAKDwECBIY9AD0CAIgxAAIAiDAAAAAKAAAAJgYPAAoA/////wEAAAAAABwAAAD7AhAABwAAAAAAvAIAAAAAAQICIlN5c3RlbQDhcQWKAAAACgCZEmbhmRJm4XEFigBI1Y8ABAAAAC0BAQAEAAAA8AEAAAMAAAAAAA==\" /> và nhóm 3 là nhóm $[20;25]$ có <img src=\"data:image/x-wmf;base64,183GmgAAAAAAACAFQAIACQAAAABxWQEACQAAA+QBAAACAKkAAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADAJAAiAFCwAAACYGDwAMAE1hdGhUeXBlAABgABIAAAAmBg8AGgD/////AAAQAAAAwP///6b////gBAAA5gEAAAUAAAAJAgAAAAIFAAAAFALjAVIBHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEAAAkAAAAyCgAAAAABAAAAMw7AAQUAAAAUAoABZgMcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAAAKAAAAMgoAAAAAAgAAADQzwAAAAwUAAAAUAoABNAAcAAAA+wKA/gAAAAAAAJABAQAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQAABAAAAPABAQAKAAAAMgoAAAAAAgAAAGNmqAAAAwUAAAAUAoABOgIcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wA3AAACgBoalgI/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAAAJAAAAMgoAAAAAAQAAAD0AAAOpAAAAJgYPAEgBQXBwc01GQ0MBACEBAAAhAQAARGVzaWduIFNjaWVuY2UsIEluYy4ABQEABwREU01UNwABZh5UZVggSW5wdXQgTGFuZ3VhZ2UAe2MgZl8zPTQzfQATV2luQWxsQmFzaWNDb2RlUGFnZXMAEQVUaW1lcyBOZXcgUm9tYW4AEQNTeW1ib2wAEQVDb3VyaWVyIE5ldwARBE1UIEV4dHJhABIACCEvJ/JfIY8hL0dfQVDyHx5BUPQVD0EA9EX0JfSPQl9BAPQQD0NfQQDyHyCl8gol9I8h9BAPQQD0D0j0F/SPQQDyGl9EX0X0X0X0X0EPDAEAAQABAgICAgACAAEBAQADAAEABAAACgEAEAAAAAAAAAAPAQIAg2MAAgCDZgAPAAMAGwAACwEADwECAIgzAAAPAAEBAAoPAQIEhj0APQIAiDQAAgCIMwAAAAoAAAAmBg8ACgD/////AQAAAAAAHAAAAPsCEAAHAAAAAAC8AgAAAAABAgIiU3lzdGVtAHxxBYoAAAAKAIoPZnyKD2Z8cQWKAEjVjwAEAAAALQEAAAQAAADwAQEAAwAAAAAA\" /></p>\n<p>Ta có tứ phân vị thứ ba là: <img src=\"data:image/x-wmf;base64,183GmgAAAAAAAOAawAQACQAAAAAxQAEACQAAA6AEAAAEAE4BAAAAAAUAAAACAQEAAAAFAAAAAQL///8ABQAAAC4BGQAAAAUAAAALAgAAAAAFAAAADALABOAaCwAAACYGDwAMAE1hdGhUeXBlAAAAARIAAAAmBg8AGgD/////AAAQAAAAwP///6////+gGgAAbwQAAAgAAAD6AgAAEAAAAAAAAAIEAAAALQEAAAUAAAAUAmAC0wUFAAAAEwJgAnEKBQAAABQCYAI1EQUAAAATAmACmxUFAAAACQIAAAACBQAAABQCLQLPCRwAAAD7AiD/AAAAAAAAkAEAAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAJAAAAMgoAAAAAAQAAADMAwAEFAAAAFAIjAy8BHAAAAPsCIP8AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQECAAQAAADwAQEACQAAADIKAAAAAAEAAAAzAMABBQAAABQCTwQ3CBwAAAD7AiD/AAAAAAAAkAEAAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAQAEAAAA8AECAAkAAAAyCgAAAAABAAAANADAAQUAAAAUAsoB7QUcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQIABAAAAPABAQAKAAAAMgoAAAAAAgAAADQ1wAAAAwUAAAAUAs4BTxEcAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAgANAAAAMgoAAAAABAAAADQ1NDPAAAoCwAAAAwUAAAAUAsACVwscAAAA+wKA/gAAAAAAAJABAAAAAAACABBUaW1lcyBOZXcgUm9tYW4A/v///2jLjwCMH+x2QAAAAAQAAAAtAQIABAAAAPABAQASAAAAMgoAAAAABwAAAC4yNS41MjYFTALAAB4IYAA6AsAAAAMFAAAAFALsA5kSHAAAAPsCgP4AAAAAAACQAQAAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEBAAQAAADwAQIACgAAADIKAAAAAAIAAAAxMMAAAAMFAAAAFALKAbEIHAAAAPsCgP4AAAAAAACQAQEAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQECAAQAAADwAQEACgAAADIKAAAAAAIAAABjZqgAAAMFAAAAFALAAi4AHAAAAPsCgP4AAAAAAACQAQEAAAAAAgAQVGltZXMgTmV3IFJvbWFuAP7///9oy48AjB/sdkAAAAAEAAAALQEBAAQAAADwAQIADAAAADIKAAAAAAMAAABRdGwFCQNoCAADBQAAABQC7AN+BxwAAAD7AoD+AAAAAAAAkAEBAAAAAAIAEFRpbWVzIE5ldyBSb21hbgD+////aMuPAIwf7HZAAAAABAAAAC0BAgAEAAAA8AEBAAkAAAAyCgAAAAABAAAAbgAAAwUAAAAUArMBBQUcAAAA+wKA/gAAAAAAAJABAAAAAQACABBTeW1ib2wACAAACgCoalgI/v///2jLjwCMH+x2QAAAAAQAAAAtAQEABAAAAPABAgAKAAAAMgoAAAAAAgAAAOb2pAUAAwUAAAAUAsoBowcJAAAAMgoAAAAAAQAAAC0AAAMFAAAAFALOAQUTCQAAADIKAAAAAAEAAAAtAAADBQAAABQC6gFnEAoAAAAyCgAAAAACAAAA5vZsBQADBQAAABQCwAIXAg8AAAAyCgAAAAAFAAAAPSs9Kz0A4AGACOIClggAAwUAAAAUAhMDBQUKAAAAMgoAAAAAAgAAAOf3pAUAAwUAAAAUAikDZxAKAAAAMgoAAAAAAgAAAOf3bAUAAwUAAAAUAhoEZxAKAAAAMgoAAAAAAgAAAOj4bAUAAwUAAAAUAlEEBQUKAAAAMgoAAAAAAgAAAOj4pAUAA04BAAAmBg8AkQJBcHBzTUZDQwEAagIAAGoCAABEZXNpZ24gU2NpZW5jZSwgSW5jLgAFAQAHBERTTVQ3AAFmaFRlWCBJbnB1dCBMYW5ndWFnZQB7UV8zPXQrXGxlZnQoXGZyYWN7NDUtYyBmXzN9e25fNH1ccmlnaHQpIC4gbD0yNStcbGVmdChcZnJhY3s0NS00M317MTB9XHJpZ2h0KSAuNT0yNn0AE1dpbkFsbEJhc2ljQ29kZVBhZ2VzABEFVGltZXMgTmV3IFJvbWFuABEDU3ltYm9sABEFQ291cmllciBOZXcAEQRNVCBFeHRyYQASAAghLyfyXyGPIS9HX0FQ8h8eQVD0FQ9BAPRF9CX0j0JfQQD0EA9DX0EA8h8gpfIKJfSPIfQQD0EA9A9I9Bf0j0EA8hpfRF9F9F9F9F9BDwwBAAEAAQICAgIAAgABAQEAAwABAAQAAAoBABAAAAAAAAAADwECAINRAA8AAwAbAAALAQAPAQIAiDMAAA8AAQEACg8BAgSGPQA9AgCDdAACBIYrACsDAAEDAA8AAQAPAQMACwAADwABAA8BAgCINAACAIg1AAIEhhIiLQIAg2MAAgCDZgAPAAMAGwAACwEADwECAIgzAAAPAAEBAAAKAQAPAQIAg24ADwADABsAAAsBAA8BAgCINAAADwABAQAAAAAKDwECAJYoAAIAlikAAAIAgi4AAgCDbAACBIY9AD0CAIgyAAIAiDUAAgSGKwArAwABAwAPAAEADwEDAAsAAA8AAQAPAQIAiDQAAgCINQACBIYSIi0CAIg0AAIAiDMAAA8AAQAPAQIAiDEAAgCIMAAAAAACAJYoAAIAlikAAAIAgi4AAgCINQACBIY9AD0CAIgyAAIAiDYAAABtCgAAACYGDwAKAP////8BAAAAAAAIAAAA+gIAAAAAAAAAAAAABAAAAC0BAgAcAAAA+wIQAAcAAAAAALwCAAAAAAECAiJTeXN0ZW0AAHEFigAAAAoAvxJmlr8SZpZxBYoASNWPAAQAAAAtAQMABAAAAPABAQADAAAAAAA=\" /></p>\n<p>Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là:  $Q_{3}-Q_{1}=26-15=11$ </p>\n<p>c) Sai</p>\n<p> Số trung bình cộng của mẫu số liệu ghép nhóm của công ty trên là:  $\\sqrt{x_{}}=\\left[15.12,5+18.17,5+10.22,5+10.27,5+5.32,5+2.37,5\\right)=\\left[62\\right)$  </p>\n<p>Phương sai của mẫu số liệu ghép nhóm của công ty trên là:</p>\n<p> $\\begin{aligned} s^{2}=\\left[15\\cdot \\left(12,5-\\left[62\\right)\\right)^{2}+18\\cdot \\left(17,5-\\left[62\\right)\\right)^{2}+10\\cdot \\left(22,5-\\left[62\\right)\\right)^{2}+10\\cdot \\left(27,5-\\left[62\\right)\\right)^{2}\\right) \\\\ +\\left[5\\cdot \\left(32,5-\\left[62\\right)\\right)^{2}+2\\cdot \\left(37,5-\\left[62\\right)\\right)^{2}\\right) \\\\ \\approx 49,14 \\end{aligned}$ </p>\n<p>d) Đúng</p>\n<p>Độ lệch chuẩn của mẫu số liệu ghép nhóm của công ty trên là:  $s=\\left]s^{2}\\right[=\\left]49,14\\right[\\approx 7$ ."
+        }
+      ],
+      "part3Details": [
+        {
+          "questionId": "p3_q1_myb5fj99_0",
+          "number": 17,
+          "prompt": "Trong không gian  $Oxyz$ , cho hai điểm  $A\\left(1;2;1\\right);B\\left(2;-1;3\\right)$  và điểm  $M\\in \\left(Oxy\\right)$  sao cho  $MA^{2}+MB^{2}$  nhỏ nhất. Tổng hoành độ và tung độ của điểm  $M$  là?</p>",
+          "studentAnswer": "",
+          "correctAnswer": "2",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.5,
+          "explanation": "<p>Đáp số: 2</p>\n<p>Ta thấy  $M\\left(a;b;0\\right)\\in \\left(Oxy\\right)$ . Gọi  $I\\left(\\left[3\\right);\\left[1\\right);2\\right)$  là trung điểm của đoạn thẳng  $AB$ </p>\n<p>Ta có:  $MA^{2}+MB^{2}=\\overrightarrow{MA}^{2}+\\overrightarrow{MB}^{2}=\\left(\\overrightarrow{IA}-\\overrightarrow{IM}\\right)^{2}+\\left(\\overrightarrow{IB}-\\overrightarrow{IM}\\right)^{2}$ </p>\n<p> $=\\left(\\overrightarrow{IA}^{2}+\\overrightarrow{IM}^{2}-2\\overrightarrow{IA}.\\overrightarrow{IM}\\right)+\\left(\\overrightarrow{IB}^{2}+\\overrightarrow{IM}^{2}-2\\overrightarrow{IB}.\\overrightarrow{IM}\\right)=2IM^{2}+2IA^{2}=2IM^{2}+7$ </p>\n<p>Suy ra  $MA^{2}+MB^{2}$  nhỏ nhất  $\\Leftrightarrow IM$  ngắn nhất  $\\Leftrightarrow M$  là hình chiếu vuông góc của  $I$  trên mặt phẳng  $\\left(Oxy\\right)$ .</p>\n<p>Suy ra  $M\\left(\\left[3\\right);\\left[1\\right);0\\right)$ . Như vậy  $a=\\left[3\\right),b=\\left[1\\right)\\Rightarrow a+b=\\left[3\\right)+\\left[1\\right)=2$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p3_q2_myb5fj9a_1",
+          "number": 18,
+          "prompt": "Mỗi ngày anh Vũ đều tham gia CLB chạy bộ để rèn luyện sức khoẻ. Quãng đường chạy bộ mỗi ngày (đơn vị: km) của anh Vũ trong 20 ngày được thống kê lại ở bảng sau:</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>Phương sai của mẫu số liệu ghép nhóm là bao nhiêu (<i>làm tròn đến hàng phần trăm</i>)</p>",
+          "studentAnswer": "",
+          "correctAnswer": "0,13",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.5,
+          "explanation": "<p>Đáp số: 0,13</p>\n<p><b><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></b></p>\n<p>Số trung bình:  $x'''=\\left[3.2,85+6.3,15+5.3,45+4.3,75+2.4,05\\right)=3,39$ </p>\n<p>Phương sai:  $S^{2}=\\left[3.2,85^{2}+6.3,15^{2}+5.3,45^{2}+4.3,75^{2}+2.4,05^{2}\\right)-3,39^{2}\\approx 0,13$ .</p>\n<p>"
+        },
+        {
+          "questionId": "p3_q3_myb5fj9c_2",
+          "number": 19,
+          "prompt": "Đồ thị hàm số  $y=x^{3}+ax^{2}+bx+c$  đi qua điểm  $\\left(1\\;;0\\right)$  và có điểm cực trị  $\\left(-2\\;;0\\right)$ . Tính giá trị biểu thức  $T=a^{2}+b^{2}+c^{2}$ .</p>",
+          "studentAnswer": "",
+          "correctAnswer": "25",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.5,
+          "explanation": "<p><b>Đáp án: 25</b></p>\n<p>Ta có  $y=x^{3}+ax^{2}+bx+c\\Rightarrow y'=3x^{2}+2ax+b$ .</p>\n<p>Theo giả thiết ta có hệ phương trình  $\\begin{cases} y\\left(1\\right)=0 \\\\ y\\left(-2\\right)=0 \\\\ y'\\left(-2\\right)=0 \\end{cases}\\Leftrightarrow \\begin{cases} 0=1^{3}+a.1^{2}+b.1+c \\\\ 0=\\left(-2\\right)^{3}+a.\\left(-2\\right)^{2}+b.\\left(-2\\right)+c \\\\ 0=3.\\left(-2\\right)^{2}+2a.\\left(-2\\right)+b \\end{cases}$ </p>\n<p> $\\Leftrightarrow \\begin{cases} a+b+c=-1 \\\\ 4a-2b+c=8 \\\\ -4a+b=-12 \\end{cases}\\Leftrightarrow \\begin{cases} a=3 \\\\ b=0 \\\\ c=-4 \\end{cases}$ .</p>\n<p>Vậy  $T=a^{2}+b^{2}+c^{2}=3^{2}+0^{2}+\\left(-4\\right)^{2}=25.$ </p>\n<p>"
+        },
+        {
+          "questionId": "p3_q4_myb5fj9e_3",
+          "number": 20,
+          "prompt": "Một doanh nghiệp sản xuất dự định trong một tháng sản xuất nhiều hơn 10 sản phẩm và không quá  $80$  sản phẩm. Nếu doanh nghiệp sản xuất  $x$  sản phẩm  $\\left(10<x\\le 80\\right)$  thì doanh thu nhận được khi bán hết số sản phẩm đó là  $F\\left(x\\right)=x^{3}-5x^{2}+10x+30$  (triệu đồng). Trong đó chi phí vận hành máy móc cho  $x$  sản phẩm là  $G\\left(x\\right)=2x^{2}+5x+10$  (triệu đồng). Tổng chi phí mua nguyên vật liệu là  $H\\left(x\\right)=3x^{3}+2x-4$  (triệu đồng) nhưng do doanh nghiệp đó mua nguyên vật liệu với số lượng lớn nên được giảm  $10\\%$  cho 10 sản phẩm đầu tiên doanh nghiệp sản xuất và giảm  $20\\%$  cho số sản phẩm còn lại. Hỏi doanh nghiệp cần sản xuất bao nhiêu sản phẩm để lợi nhuận thu được là lớn nhất, giả sử bán hết  $x$  sản phẩm đã sản xuất. (<i>làm tròn đến hàng đơn vị</i>).</p>",
+          "studentAnswer": "",
+          "correctAnswer": "24",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.5,
+          "explanation": "<p>Đáp số: 24 </p>\n<p>Ta có lợi nhuận  $P(x)$ <b> </b>được tính bằng doanh thu trừ đi tổng chi phí:  $P\\left(x\\right)=F\\left(x\\right)-G\\left(x\\right)-H\\left(x\\right)$ .</p>\n<p>Với  $H\\left(x\\right)=0,9\\left(3.10^{3}+2.10-4\\right)+0,8\\left(3\\left(x-10\\right)^{3}+2\\left(x-10\\right)-4\\right)=\\left[12\\right)x^{3}-72x^{2}+\\left[3608\\right)x+\\left[1476\\right)$                                                                                                                                                                     </p>\n<p>     $P\\left(x\\right)=F\\left(x\\right)-G\\left(x\\right)-H\\left(x\\right)=\\left[-7\\right)x^{3}+65x^{2}-\\left[3583\\right)x-\\left[1376\\right)$ </p>\n<p>Ta có:  $P'\\left(x\\right)=-\\left[21\\right)x^{2}+130x-\\left[3583\\right)$ </p>\n<p> $P'(x)=0\\Leftrightarrow \\left[\\begin{aligned} x\\approx 23,8\\;(t/m) \\\\ x\\approx 7,2\\;(l) \\end{aligned}\\right.$ </p>\n<p>Ta có Bảng biến thiên</p>\n<p><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></p>\n<p>  Vậy doanh nghiệp cần sản xuất  24 sản phẩm thì lợi nhuận thu được là lớn nhất.</p>\n<p>"
+        },
+        {
+          "questionId": "p3_q5_myb5fj9i_4",
+          "number": 21,
+          "prompt": "Trong các bộ phim để diễn các cảnh quay hành động bay nhảy trên cao, đạo diễn sử dụng một hệ thống dây kéo được kết nối với diễn viên, để hỗ trợ diễn viên di chuyển trong quá trình diễn xuất các cảnh quay hành động khó trên cao. Giả sử một diễn viễn đang đứng tại vị trí điểm  $A$  trên mặt phẳng  $\\left(\\alpha\\right)$  và chịu tác động của ba lực  $\\overrightarrow{F_{1}},\\;\\overrightarrow{\\;F_{2}},\\;\\;\\overrightarrow{F_{3}}$  của ba sợi dây kéo (tham khảo hình vẽ). Các lực  $\\overrightarrow{F_{1}},\\;\\;\\overrightarrow{F_{2}}$  có giá nằm trong  $\\left(\\alpha\\right)$  và  $\\left(\\overrightarrow{F_{1}},\\;\\;\\overrightarrow{F_{2}}\\right)=120^\\circ$ , còn lực  $\\overrightarrow{F_{3}}$  có giá vuông góc với  $\\left(\\alpha\\right)$  và hướng lên trên. Biết rằng để kéo diễn viên đó từ vị trí điểm  $A$  đến vị trí điểm  $B$  thì độ lớn của ba lực đó lần lượt là  $20$ N,  $15$ N và  $10$ N. Hãy xác định cường độ hợp lực của các lực  $\\overrightarrow{F_{1}},\\;\\overrightarrow{\\;F_{2}},\\;\\;\\overrightarrow{F_{3}}$ . <i>(Kết quả làm tròn đến hàng phần chục)</i></p>\n<p><b><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></b></p>",
+          "studentAnswer": "",
+          "correctAnswer": "20,6",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.5,
+          "explanation": "<p><b>Đáp số: 20,6</b></p>\n<p>Gọi  $\\vec{F}$  là hợp lực của các lực  $\\overrightarrow{F_{1}},\\;\\overrightarrow{\\;F_{2}},\\;\\;\\overrightarrow{F_{3}}$  tức là  $\\vec{F}=\\overrightarrow{F_{1}}+\\overrightarrow{F_{2}}+\\overrightarrow{F_{3}}$  ta có:</p>\n<p> $\\left|\\vec{F}\\right|^{2}=\\left(\\overrightarrow{F_{1}}+\\overrightarrow{F_{2}}+\\overrightarrow{F_{3}}\\right)^{2}=\\overrightarrow{F_{1}^{2}}+\\overrightarrow{F_{2}^{2}}+\\overrightarrow{F_{3}^{2}}+2.\\overrightarrow{F_{1}}.\\overrightarrow{F_{2}}+2.\\overrightarrow{F_{2}}.\\overrightarrow{F_{3}}+2.\\overrightarrow{F_{3}}.\\overrightarrow{F_{1`}}$ </p>\n<p> $=20^{2}+15^{2}+10^{2}+2.20.15.cos120^\\circ \\;=725-300=425$ </p>\n<p>Vậy  $\\left|\\vec{F}\\right|=\\left]425\\right[\\approx 20,6$ N.</p>\n<p>"
+        },
+        {
+          "questionId": "p3_q6_myb5fj9l_5",
+          "number": 22,
+          "prompt": "Trong không gian  $Oxyz$ , cho tam giác  $ABC$  biết  $A\\left(4\\;;\\;0\\;;\\;0\\right)$ , $B\\left(-4\\;;\\;0\\;;\\;0\\right)$ , $C\\left(0\\;;\\;5\\;;\\;2\\right)$  và  $M$  là một điểm nằm trên mặt phẳng  $\\left(Oxy\\right)$  sao cho  $MA+MB=10$ . Tính giá trị nhỏ nhất của  $MC$ (<i>kết quả làm tròn đến hàng phần trăm</i>).</p>",
+          "studentAnswer": "",
+          "correctAnswer": "2,83",
+          "isCorrect": false,
+          "score": 0,
+          "maxScore": 0.5,
+          "explanation": "<p><b>Đáp số: 2,83</b></p>\n<p>Có  $M$  là điểm trong mặt phẳng  $\\left(Oxy\\right)$  thỏa  $MA+MB=10$  và  $AB=8$ . Suy ra  $M\\in \\left(E\\right)$  có phương trình  $\\left[x^{2}\\right)+\\left[y^{2}\\right)=1$ .</p>\n<p><b><span class=\"inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[11px] italic\">[Hình ảnh đề bài]</span></b></p>\n<p>Gọi  $C'$  là hình chiếu của  $C\\left(0\\;;\\;5\\;;\\;2\\right)$  lên  $Oy$  suy ra  $C'\\left(0\\;;\\;5\\;;\\;0\\right)$ .</p>\n<p>Khi đó  $MC^{2}=MC'^{2}+CC'^{2}=MC'^{2}+4$ , do đó  $MC_{\\min}\\Leftrightarrow MC^{2}_{\\min}\\Leftrightarrow MC'_{\\min}^{2}$ .</p>\n<p>Xét trong mặt phẳng  $\\left(Oxy\\right)$ , gọi  $M\\left(x_{0};y_{0}\\right)\\in \\left(E\\right):\\left[x^{2}\\right)+\\left[y^{2}\\right)=1\\Rightarrow \\left[x_{0}^{2}\\right)+\\left[y_{0}^{2}\\right)=1$ .</p>\n<p>Ta có  $MC'^{2}=x_{0}^{2}+\\left(5-y_{0}\\right)^{2}=25\\left(1-\\left[y_{0}^{2}\\right)\\right)+\\left(5-y_{0}\\right)^{2}=-\\left[16\\right)y_{0}^{2}-10y_{0}+50=f\\left(y_{0}\\right)\\;,\\;y_{0}\\in \\left[-3\\;;\\;3\\right]$ .</p>\n<p> $f'\\left(y_{0}\\right)=-\\left[32\\right).y_{0}-10$ .  $f'\\left(y_{0}\\right)=0\\Leftrightarrow y_{0}=-\\left[45\\right)$ .</p>\n<p> $f\\left(-\\left[45\\right)\\right)=\\left[1025\\right);f\\left(-3\\right)=64;f\\left(3\\right)=4$   $\\Rightarrow \\bigcap_{\\left[-3;3\\right]} minf\\left(y_{0}\\right)=f\\left(3\\right)=4$ .</p>\n<p>Do đó ta có:  $\\bigcap_{\\left[-3;3\\right]} MC'^{2}_{\\min}=f\\left(3\\right)=4$ , suy ra  $MC_{\\min}=2\\left]2\\right[\\approx 2,83$ ."
+        }
+      ],
+      "isAutoSubmitted": false,
+      "violationCount": 0,
+      "id": "sub_1798717538537_ovhsj"
+    },
     {
       "studentInfo": {
         "studentId": "12B1TVK15",
